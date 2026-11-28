@@ -1,5 +1,5 @@
 {
- "genere": "28/11/2026 à 11:52",
+ "genere": "28/11/2026 à 16:58",
  "seuil": 50,
  "mode_cotes": false,
  "mode_cotes_stats": [
@@ -132,18 +132,6 @@
    "fam": "fd"
   },
   {
-   "jour": "2026-11-28",
-   "heure": "14:00",
-   "ligue": "La Liga",
-   "match": "Betis - Vallecano",
-   "home": "Betis",
-   "away": "Vallecano",
-   "pari": "Les deux équipes marquent",
-   "k": 4,
-   "p": 0.593,
-   "fam": "uk_odds"
-  },
-  {
    "jour": "2026-11-29",
    "heure": "12:15",
    "ligue": "Eredivisie",
@@ -214,6 +202,18 @@
    "k": 4,
    "p": 0.578,
    "fam": "uk_odds"
+  },
+  {
+   "jour": "2026-11-29",
+   "heure": "18:30",
+   "ligue": "La Liga",
+   "match": "Celta - Villarreal",
+   "home": "Celta",
+   "away": "Villarreal",
+   "pari": "Plus de 2.5 buts",
+   "k": 7,
+   "p": 0.578,
+   "fam": "uk_odds"
   }
  ],
  "ticket": null,
@@ -271,27 +271,6 @@
     ]
    ],
    "buts": 2.4
-  },
-  {
-   "jour": "2026-11-28",
-   "heure": "16:30",
-   "ligue": "Liga Portugal",
-   "match": "Moreirense - Santa Clara",
-   "home": "Moreirense",
-   "away": "Santa Clara",
-   "score": "1-1",
-   "p": 0.129,
-   "alt": [
-    [
-     "0-1",
-     0.111
-    ],
-    [
-     "1-0",
-     0.098
-    ]
-   ],
-   "buts": 2.5
   },
   {
    "jour": "2026-11-29",
@@ -352,6 +331,27 @@
     [
      "1-0",
      0.091
+    ]
+   ],
+   "buts": 2.5
+  },
+  {
+   "jour": "2026-11-29",
+   "heure": "14:00",
+   "ligue": "La Liga",
+   "match": "Valencia - Osasuna",
+   "home": "Valencia",
+   "away": "Osasuna",
+   "score": "1-1",
+   "p": 0.125,
+   "alt": [
+    [
+     "1-0",
+     0.121
+    ],
+    [
+     "2-1",
+     0.09
     ]
    ],
    "buts": 2.5
@@ -476,17 +476,6 @@
  ],
  "cartons": [
   {
-   "jour": "2026-11-28",
-   "heure": "16:30",
-   "ligue": "Eredivisie",
-   "match": "Excelsior - Telstar",
-   "home": "Excelsior",
-   "away": "Telstar",
-   "pari": "Moins de 3.5 cartons",
-   "p": 0.594,
-   "mu": 3.3
-  },
-  {
    "jour": "2026-11-29",
    "heure": "13:30",
    "ligue": "Jupiler League",
@@ -518,28 +507,6 @@
    "pari": "Plus de 3.5 cartons",
    "p": 0.581,
    "mu": 4.2
-  },
-  {
-   "jour": "2026-11-28",
-   "heure": "15:00",
-   "ligue": "Serie A",
-   "match": "Frosinone - Parma",
-   "home": "Frosinone",
-   "away": "Parma",
-   "pari": "Moins de 3.5 cartons",
-   "p": 0.578,
-   "mu": 3.3
-  },
-  {
-   "jour": "2026-11-28",
-   "heure": "15:30",
-   "ligue": "Bundesliga",
-   "match": "Paderborn - Schalke 04",
-   "home": "Paderborn",
-   "away": "Schalke 04",
-   "pari": "Moins de 3.5 cartons",
-   "p": 0.577,
-   "mu": 3.4
   },
   {
    "jour": "2026-11-28",
@@ -584,6 +551,39 @@
    "pari": "Plus de 3.5 cartons",
    "p": 0.572,
    "mu": 4.1
+  },
+  {
+   "jour": "2026-11-29",
+   "heure": "12:15",
+   "ligue": "Eredivisie",
+   "match": "Den Haag - Utrecht",
+   "home": "Den Haag",
+   "away": "Utrecht",
+   "pari": "Plus de 3.5 cartons",
+   "p": 0.57,
+   "mu": 4.1
+  },
+  {
+   "jour": "2026-11-28",
+   "heure": "20:45",
+   "ligue": "Ligue 1",
+   "match": "Le Mans - Lille",
+   "home": "Le Mans",
+   "away": "Lille",
+   "pari": "Moins de 4.5 cartons",
+   "p": 0.57,
+   "mu": 4.3
+  },
+  {
+   "jour": "2026-11-29",
+   "heure": "15:05",
+   "ligue": "Premier League",
+   "match": "Crystal Palace - Hull",
+   "home": "Crystal Palace",
+   "away": "Hull",
+   "pari": "Moins de 4.5 cartons",
+   "p": 0.569,
+   "mu": 4.3
   }
  ],
  "cc_stat": {
@@ -921,7 +921,7 @@
     "ok": true
    }
   ],
-  "en_attente": 37
+  "en_attente": 38
  },
  "bilans": {
   "jour": {
@@ -1249,7 +1249,7 @@
      "ok": true
     }
    ],
-   "en_attente": 37
+   "en_attente": 38
   },
   "cote2": {
    "n": 17,
@@ -1743,7 +1743,7 @@
      "ok": false
     }
    ],
-   "en_attente": 15
+   "en_attente": 16
   },
   "cartons": {
    "n": 76,
@@ -2070,7 +2070,7 @@
      "ok": true
     }
    ],
-   "en_attente": 20
+   "en_attente": 23
   },
   "corners": {
    "n": 62,

@@ -604,3 +604,8 @@ cle,genere,jour,ligue,match,home,away,pari,k,p,resultat,type,extra,reel
 2026-11-29|Porto|Sp Lisbon|Plus de 8.5 corners,2026-11-28 11:52,2026-11-29,Liga Portugal,Porto - Sp Lisbon,Porto,Sp Lisbon,Plus de 8.5 corners,-1,0.555,,corners,,
 2026-11-29|Feyenoord|Ajax|Plus de 9.5 corners,2026-11-28 11:52,2026-11-29,Eredivisie,Feyenoord - Ajax,Feyenoord,Ajax,Plus de 9.5 corners,-1,0.554,,corners,,
 2026-11-28|Le Mans|Lille|Moins de 9.5 corners,2026-11-28 11:52,2026-11-28,Ligue 1,Le Mans - Lille,Le Mans,Lille,Moins de 9.5 corners,-1,0.553,,corners,,
+2026-11-29|Celta|Villarreal|Plus de 2.5 buts,2026-11-28 16:58,2026-11-29,La Liga,Celta - Villarreal,Celta,Villarreal,Plus de 2.5 buts,7,0.578,,jour,,
+2026-11-29|Valencia|Osasuna|score,2026-11-28 16:58,2026-11-29,La Liga,Valencia - Osasuna,Valencia,Osasuna,1-1,-1,0.125,,score,,
+2026-11-29|Den Haag|Utrecht|Plus de 3.5 cartons,2026-11-28 16:58,2026-11-29,Eredivisie,Den Haag - Utrecht,Den Haag,Utrecht,Plus de 3.5 cartons,-1,0.57,,cartons,,
+2026-11-28|Le Mans|Lille|Moins de 4.5 cartons,2026-11-28 16:58,2026-11-28,Ligue 1,Le Mans - Lille,Le Mans,Lille,Moins de 4.5 cartons,-1,0.57,,cartons,,
+2026-11-29|Crystal Palace|Hull|Moins de 4.5 cartons,2026-11-28 16:58,2026-11-29,Premier League,Crystal Palace - Hull,Crystal Palace,Hull,Moins de 4.5 cartons,-1,0.569,,cartons,,
