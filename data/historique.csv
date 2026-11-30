@@ -525,120 +525,126 @@ cle,genere,jour,ligue,match,home,away,pari,k,p,resultat,type,extra,reel
 2026-11-27|São Paulo FC|Clube do Remo|score,2026-11-26 18:32,2026-11-27,Brasileirão,São Paulo FC - Clube do Remo,São Paulo FC,Clube do Remo,1-0,-1,0.124,0.0,score,,3-1
 2026-11-26|CSKA Sofia|Trabzonspor|score,2026-11-26 18:32,2026-11-26,Conference League,CSKA Sofia - Trabzonspor,CSKA Sofia,Trabzonspor,1-1,-1,0.122,0.0,score,,1-2
 2026-11-26|cote2|2026-11-26|Dinamo Zagreb|Bayer Leverkusen|Plus de 1.5 buts+2026-11-26|Crystal Palace|Real Sociedad|Plus de 1.5 buts+2026-11-26|SC Freiburg|FC Twente|Plus de 1.5 buts,2026-11-26 18:32,2026-11-26,Ticket,Ticket du 26/11,,,"3 paris, cote ~1.9",-1,0.526,1.0,cote2,2026-11-26|Dinamo Zagreb|Bayer Leverkusen|Plus de 1.5 buts;2026-11-26|Crystal Palace|Real Sociedad|Plus de 1.5 buts;2026-11-26|SC Freiburg|FC Twente|Plus de 1.5 buts,3/3 paris gagnés
-2026-11-27|Levante|Santander|Plus de 1.5 buts,2026-11-27 18:15,2026-11-27,La Liga,Levante - Santander,Levante,Santander,Plus de 1.5 buts,6,0.877,,jour,,
-2026-11-28|Frosinone|Parma|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,Serie A,Frosinone - Parma,Frosinone,Parma,Plus de 1.5 buts,6,0.868,,jour,,
-2026-11-28|Cambuur|Sparta Rotterdam|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,Eredivisie,Cambuur - Sparta Rotterdam,Cambuur,Sparta Rotterdam,Plus de 1.5 buts,6,0.852,,jour,,
-2026-11-28|Man United|Brentford|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,Premier League,Man United - Brentford,Man United,Brentford,Plus de 1.5 buts,6,0.846,,jour,,
-2026-11-28|Betis|Vallecano|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,La Liga,Betis - Vallecano,Betis,Vallecano,Plus de 1.5 buts,6,0.842,,jour,,
-2026-11-28|Arouca|Rio Ave|1X (domicile ou nul),2026-11-27 18:15,2026-11-28,Liga Portugal,Arouca - Rio Ave,Arouca,Rio Ave,1X (domicile ou nul),2,0.837,,jour,,
-2026-11-28|Elche|Ath Madrid|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,La Liga,Elche - Ath Madrid,Elche,Ath Madrid,Plus de 1.5 buts,6,0.836,,jour,,
-2026-11-27|Groningen|Willem II|Plus de 1.5 buts,2026-11-27 18:15,2026-11-27,Eredivisie,Groningen - Willem II,Groningen,Willem II,Plus de 1.5 buts,6,0.834,,jour,,
-2026-11-28|Paris SG|Lorient|Victoire domicile,2026-11-27 18:15,2026-11-28,Ligue 1,Paris SG - Lorient,Paris SG,Lorient,Victoire domicile,0,0.833,,jour,,
-2026-11-27|Werder Bremen|M'gladbach|1X (domicile ou nul),2026-11-27 18:15,2026-11-27,Bundesliga,Werder Bremen - M'gladbach,Werder Bremen,M'gladbach,1X (domicile ou nul),2,0.827,,jour,,
-2026-11-28|Lommel SK|Waregem|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,Jupiler League,Lommel SK - Waregem,Lommel SK,Waregem,Plus de 1.5 buts,6,0.821,,jour,,
-2026-11-28|Mainz|Union Berlin|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,Bundesliga,Mainz - Union Berlin,Mainz,Union Berlin,Plus de 1.5 buts,6,0.817,,jour,,
-2026-11-27|Oud-Heverlee Leuven|Kortrijk|Plus de 1.5 buts,2026-11-27 18:15,2026-11-27,Jupiler League,Oud-Heverlee Leuven - Kortrijk,Oud-Heverlee Leuven,Kortrijk,Plus de 1.5 buts,6,0.815,,jour,,
-2026-11-28|Gaziantep|Amedspor|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,Süper Lig,Gaziantep - Amedspor,Gaziantep,Amedspor,Plus de 1.5 buts,6,0.811,,jour,,
-2026-11-28|Leeds|Coventry|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,Premier League,Leeds - Coventry,Leeds,Coventry,Plus de 1.5 buts,6,0.81,,jour,,
+2026-11-27|Levante|Santander|Plus de 1.5 buts,2026-11-27 18:15,2026-11-27,La Liga,Levante - Santander,Levante,Santander,Plus de 1.5 buts,6,0.877,1.0,jour,,1-3
+2026-11-28|Frosinone|Parma|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,Serie A,Frosinone - Parma,Frosinone,Parma,Plus de 1.5 buts,6,0.868,1.0,jour,,3-0
+2026-11-28|Cambuur|Sparta Rotterdam|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,Eredivisie,Cambuur - Sparta Rotterdam,Cambuur,Sparta Rotterdam,Plus de 1.5 buts,6,0.852,1.0,jour,,2-2
+2026-11-28|Man United|Brentford|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,Premier League,Man United - Brentford,Man United,Brentford,Plus de 1.5 buts,6,0.846,1.0,jour,,0-4
+2026-11-28|Betis|Vallecano|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,La Liga,Betis - Vallecano,Betis,Vallecano,Plus de 1.5 buts,6,0.842,0.0,jour,,0-1
+2026-11-28|Arouca|Rio Ave|1X (domicile ou nul),2026-11-27 18:15,2026-11-28,Liga Portugal,Arouca - Rio Ave,Arouca,Rio Ave,1X (domicile ou nul),2,0.837,1.0,jour,,0-0
+2026-11-28|Elche|Ath Madrid|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,La Liga,Elche - Ath Madrid,Elche,Ath Madrid,Plus de 1.5 buts,6,0.836,1.0,jour,,2-3
+2026-11-27|Groningen|Willem II|Plus de 1.5 buts,2026-11-27 18:15,2026-11-27,Eredivisie,Groningen - Willem II,Groningen,Willem II,Plus de 1.5 buts,6,0.834,1.0,jour,,1-1
+2026-11-28|Paris SG|Lorient|Victoire domicile,2026-11-27 18:15,2026-11-28,Ligue 1,Paris SG - Lorient,Paris SG,Lorient,Victoire domicile,0,0.833,1.0,jour,,2-0
+2026-11-27|Werder Bremen|M'gladbach|1X (domicile ou nul),2026-11-27 18:15,2026-11-27,Bundesliga,Werder Bremen - M'gladbach,Werder Bremen,M'gladbach,1X (domicile ou nul),2,0.827,1.0,jour,,3-3
+2026-11-28|Lommel SK|Waregem|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,Jupiler League,Lommel SK - Waregem,Lommel SK,Waregem,Plus de 1.5 buts,6,0.821,0.0,jour,,0-1
+2026-11-28|Mainz|Union Berlin|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,Bundesliga,Mainz - Union Berlin,Mainz,Union Berlin,Plus de 1.5 buts,6,0.817,1.0,jour,,2-1
+2026-11-27|Oud-Heverlee Leuven|Kortrijk|Plus de 1.5 buts,2026-11-27 18:15,2026-11-27,Jupiler League,Oud-Heverlee Leuven - Kortrijk,Oud-Heverlee Leuven,Kortrijk,Plus de 1.5 buts,6,0.815,1.0,jour,,2-2
+2026-11-28|Gaziantep|Amedspor|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,Süper Lig,Gaziantep - Amedspor,Gaziantep,Amedspor,Plus de 1.5 buts,6,0.811,1.0,jour,,1-2
+2026-11-28|Leeds|Coventry|Plus de 1.5 buts,2026-11-27 18:15,2026-11-28,Premier League,Leeds - Coventry,Leeds,Coventry,Plus de 1.5 buts,6,0.81,1.0,jour,,3-0
 2026-11-28|Deportivo Cali|Atlético Bucaramanga|score,2026-11-27 18:15,2026-11-28,Liga Colombia,Deportivo Cali - Atlético Bucaramanga,Deportivo Cali,Atlético Bucaramanga,1-1,-1,0.131,1.0,score,,1-1
 2026-11-28|Millonarios|América de Cali|score,2026-11-27 18:15,2026-11-28,Liga Colombia,Millonarios - América de Cali,Millonarios,América de Cali,1-1,-1,0.131,0.0,score,,0-0
-2026-11-28|Moreirense|Santa Clara|score,2026-11-27 18:15,2026-11-28,Liga Portugal,Moreirense - Santa Clara,Moreirense,Santa Clara,1-1,-1,0.129,,score,,
-2026-11-27|Maritimo|Nacional|score,2026-11-27 18:15,2026-11-27,Liga Portugal,Maritimo - Nacional,Maritimo,Nacional,1-1,-1,0.127,,score,,
-2026-11-27|Nott'm Forest|Chelsea|score,2026-11-27 18:15,2026-11-27,Premier League,Nott'm Forest - Chelsea,Nott'm Forest,Chelsea,1-1,-1,0.125,,score,,
-2026-11-27|Oud-Heverlee Leuven|Kortrijk|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-27,Jupiler League,Oud-Heverlee Leuven - Kortrijk,Oud-Heverlee Leuven,Kortrijk,Plus de 2.5 cartons,-1,0.841,,cartons,,
-2026-11-28|Moreirense|Santa Clara|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-28,Liga Portugal,Moreirense - Santa Clara,Moreirense,Santa Clara,Plus de 2.5 cartons,-1,0.839,,cartons,,
-2026-11-28|Cambuur|Sparta Rotterdam|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-28,Eredivisie,Cambuur - Sparta Rotterdam,Cambuur,Sparta Rotterdam,Plus de 2.5 cartons,-1,0.816,,cartons,,
-2026-11-28|Lommel SK|Waregem|Moins de 5.5 cartons,2026-11-27 18:15,2026-11-28,Jupiler League,Lommel SK - Waregem,Lommel SK,Waregem,Moins de 5.5 cartons,-1,0.814,,cartons,,
-2026-11-28|Angers|Lens|Moins de 5.5 cartons,2026-11-27 18:15,2026-11-28,Ligue 1,Angers - Lens,Angers,Lens,Moins de 5.5 cartons,-1,0.806,,cartons,,
-2026-11-27|Nott'm Forest|Chelsea|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-27,Premier League,Nott'm Forest - Chelsea,Nott'm Forest,Chelsea,Plus de 2.5 cartons,-1,0.799,,cartons,,
-2026-11-28|Mainz|Union Berlin|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-28,Bundesliga,Mainz - Union Berlin,Mainz,Union Berlin,Plus de 2.5 cartons,-1,0.798,,cartons,,
-2026-11-27|Brest|Paris FC|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-27,Ligue 1,Brest - Paris FC,Brest,Paris FC,Plus de 2.5 cartons,-1,0.798,,cartons,,
-2026-11-28|Malaga|Ath Bilbao|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-28,La Liga,Malaga - Ath Bilbao,Malaga,Ath Bilbao,Plus de 2.5 cartons,-1,0.797,,cartons,,
-2026-11-28|Charleroi|Beveren|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-28,Jupiler League,Charleroi - Beveren,Charleroi,Beveren,Plus de 2.5 cartons,-1,0.797,,cartons,,
-2026-11-28|Elche|Ath Madrid|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,La Liga,Elche - Ath Madrid,Elche,Ath Madrid,Moins de 11.5 corners,-1,0.784,,corners,,
-2026-11-28|Leeds|Coventry|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Premier League,Leeds - Coventry,Leeds,Coventry,Moins de 11.5 corners,-1,0.78,,corners,,
-2026-11-28|Moreirense|Santa Clara|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Liga Portugal,Moreirense - Santa Clara,Moreirense,Santa Clara,Moins de 11.5 corners,-1,0.779,,corners,,
-2026-11-28|Academico Viseu|Alverca|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Liga Portugal,Academico Viseu - Alverca,Academico Viseu,Alverca,Moins de 11.5 corners,-1,0.771,,corners,,
-2026-11-28|Le Mans|Lille|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Ligue 1,Le Mans - Lille,Le Mans,Lille,Moins de 11.5 corners,-1,0.761,,corners,,
-2026-11-28|Gaziantep|Amedspor|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Süper Lig,Gaziantep - Amedspor,Gaziantep,Amedspor,Moins de 11.5 corners,-1,0.752,,corners,,
-2026-11-28|Paris SG|Lorient|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Ligue 1,Paris SG - Lorient,Paris SG,Lorient,Moins de 11.5 corners,-1,0.749,,corners,,
-2026-11-28|Le Havre|Strasbourg|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Ligue 1,Le Havre - Strasbourg,Le Havre,Strasbourg,Moins de 11.5 corners,-1,0.747,,corners,,
-2026-11-28|Nice|Troyes|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Ligue 1,Nice - Troyes,Nice,Troyes,Moins de 11.5 corners,-1,0.747,,corners,,
-2026-11-28|Frosinone|Parma|Plus de 8.5 corners,2026-11-27 18:15,2026-11-28,Serie A,Frosinone - Parma,Frosinone,Parma,Plus de 8.5 corners,-1,0.743,,corners,,
-2026-11-28|PSV Eindhoven|Go Ahead Eagles|Les deux équipes marquent,2026-11-28 11:52,2026-11-28,Eredivisie,PSV Eindhoven - Go Ahead Eagles,PSV Eindhoven,Go Ahead Eagles,Les deux équipes marquent,4,0.67,,jour,,
-2026-11-29|St Truiden|Genk|Plus de 2.5 buts,2026-11-28 11:52,2026-11-29,Jupiler League,St Truiden - Genk,St Truiden,Genk,Plus de 2.5 buts,7,0.617,,jour,,
-2026-11-29|Hoffenheim|Augsburg|Victoire domicile,2026-11-28 11:52,2026-11-29,Bundesliga,Hoffenheim - Augsburg,Hoffenheim,Augsburg,Victoire domicile,0,0.611,,jour,,
+2026-11-28|Moreirense|Santa Clara|score,2026-11-27 18:15,2026-11-28,Liga Portugal,Moreirense - Santa Clara,Moreirense,Santa Clara,1-1,-1,0.129,0.0,score,,0-2
+2026-11-27|Maritimo|Nacional|score,2026-11-27 18:15,2026-11-27,Liga Portugal,Maritimo - Nacional,Maritimo,Nacional,1-1,-1,0.127,0.0,score,,1-2
+2026-11-27|Nott'm Forest|Chelsea|score,2026-11-27 18:15,2026-11-27,Premier League,Nott'm Forest - Chelsea,Nott'm Forest,Chelsea,1-1,-1,0.125,0.0,score,,3-2
+2026-11-27|Oud-Heverlee Leuven|Kortrijk|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-27,Jupiler League,Oud-Heverlee Leuven - Kortrijk,Oud-Heverlee Leuven,Kortrijk,Plus de 2.5 cartons,-1,0.841,1.0,cartons,,3 cartons
+2026-11-28|Moreirense|Santa Clara|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-28,Liga Portugal,Moreirense - Santa Clara,Moreirense,Santa Clara,Plus de 2.5 cartons,-1,0.839,1.0,cartons,,6 cartons
+2026-11-28|Cambuur|Sparta Rotterdam|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-28,Eredivisie,Cambuur - Sparta Rotterdam,Cambuur,Sparta Rotterdam,Plus de 2.5 cartons,-1,0.816,0.0,cartons,,0 cartons
+2026-11-28|Lommel SK|Waregem|Moins de 5.5 cartons,2026-11-27 18:15,2026-11-28,Jupiler League,Lommel SK - Waregem,Lommel SK,Waregem,Moins de 5.5 cartons,-1,0.814,1.0,cartons,,5 cartons
+2026-11-28|Angers|Lens|Moins de 5.5 cartons,2026-11-27 18:15,2026-11-28,Ligue 1,Angers - Lens,Angers,Lens,Moins de 5.5 cartons,-1,0.806,1.0,cartons,,2 cartons
+2026-11-27|Nott'm Forest|Chelsea|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-27,Premier League,Nott'm Forest - Chelsea,Nott'm Forest,Chelsea,Plus de 2.5 cartons,-1,0.799,1.0,cartons,,5 cartons
+2026-11-28|Mainz|Union Berlin|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-28,Bundesliga,Mainz - Union Berlin,Mainz,Union Berlin,Plus de 2.5 cartons,-1,0.798,1.0,cartons,,3 cartons
+2026-11-27|Brest|Paris FC|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-27,Ligue 1,Brest - Paris FC,Brest,Paris FC,Plus de 2.5 cartons,-1,0.798,1.0,cartons,,5 cartons
+2026-11-28|Malaga|Ath Bilbao|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-28,La Liga,Malaga - Ath Bilbao,Malaga,Ath Bilbao,Plus de 2.5 cartons,-1,0.797,1.0,cartons,,4 cartons
+2026-11-28|Charleroi|Beveren|Plus de 2.5 cartons,2026-11-27 18:15,2026-11-28,Jupiler League,Charleroi - Beveren,Charleroi,Beveren,Plus de 2.5 cartons,-1,0.797,1.0,cartons,,6 cartons
+2026-11-28|Elche|Ath Madrid|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,La Liga,Elche - Ath Madrid,Elche,Ath Madrid,Moins de 11.5 corners,-1,0.784,1.0,corners,,6 corners
+2026-11-28|Leeds|Coventry|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Premier League,Leeds - Coventry,Leeds,Coventry,Moins de 11.5 corners,-1,0.78,0.0,corners,,12 corners
+2026-11-28|Moreirense|Santa Clara|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Liga Portugal,Moreirense - Santa Clara,Moreirense,Santa Clara,Moins de 11.5 corners,-1,0.779,1.0,corners,,11 corners
+2026-11-28|Academico Viseu|Alverca|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Liga Portugal,Academico Viseu - Alverca,Academico Viseu,Alverca,Moins de 11.5 corners,-1,0.771,0.0,corners,,14 corners
+2026-11-28|Le Mans|Lille|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Ligue 1,Le Mans - Lille,Le Mans,Lille,Moins de 11.5 corners,-1,0.761,1.0,corners,,9 corners
+2026-11-28|Gaziantep|Amedspor|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Süper Lig,Gaziantep - Amedspor,Gaziantep,Amedspor,Moins de 11.5 corners,-1,0.752,1.0,corners,,10 corners
+2026-11-28|Paris SG|Lorient|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Ligue 1,Paris SG - Lorient,Paris SG,Lorient,Moins de 11.5 corners,-1,0.749,0.0,corners,,14 corners
+2026-11-28|Le Havre|Strasbourg|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Ligue 1,Le Havre - Strasbourg,Le Havre,Strasbourg,Moins de 11.5 corners,-1,0.747,1.0,corners,,8 corners
+2026-11-28|Nice|Troyes|Moins de 11.5 corners,2026-11-27 18:15,2026-11-28,Ligue 1,Nice - Troyes,Nice,Troyes,Moins de 11.5 corners,-1,0.747,0.0,corners,,14 corners
+2026-11-28|Frosinone|Parma|Plus de 8.5 corners,2026-11-27 18:15,2026-11-28,Serie A,Frosinone - Parma,Frosinone,Parma,Plus de 8.5 corners,-1,0.743,1.0,corners,,15 corners
+2026-11-28|PSV Eindhoven|Go Ahead Eagles|Les deux équipes marquent,2026-11-28 11:52,2026-11-28,Eredivisie,PSV Eindhoven - Go Ahead Eagles,PSV Eindhoven,Go Ahead Eagles,Les deux équipes marquent,4,0.67,0.0,jour,,4-0
+2026-11-29|St Truiden|Genk|Plus de 2.5 buts,2026-11-28 11:52,2026-11-29,Jupiler League,St Truiden - Genk,St Truiden,Genk,Plus de 2.5 buts,7,0.617,1.0,jour,,3-3
+2026-11-29|Hoffenheim|Augsburg|Victoire domicile,2026-11-28 11:52,2026-11-29,Bundesliga,Hoffenheim - Augsburg,Hoffenheim,Augsburg,Victoire domicile,0,0.611,0.0,jour,,0-4
 2026-11-29|Atlas|Toluca|1X (domicile ou nul),2026-11-28 11:52,2026-11-29,Liga MX,Atlas - Toluca,Atlas,Toluca,1X (domicile ou nul),2,0.605,,jour,,
-2026-11-29|Freiburg|RB Leipzig|1X (domicile ou nul),2026-11-28 11:52,2026-11-29,Bundesliga,Freiburg - RB Leipzig,Freiburg,RB Leipzig,1X (domicile ou nul),2,0.601,,jour,,
-2026-11-29|Standard|Club Brugge|Les deux équipes marquent,2026-11-28 11:52,2026-11-29,Jupiler League,Standard - Club Brugge,Standard,Club Brugge,Les deux équipes marquent,4,0.601,,jour,,
-2026-11-29|Zwolle|AZ Alkmaar|Les deux équipes marquent,2026-11-28 11:52,2026-11-29,Eredivisie,Zwolle - AZ Alkmaar,Zwolle,AZ Alkmaar,Les deux équipes marquent,4,0.597,,jour,,
-2026-11-29|Coritiba FBC|CR Flamengo|Victoire extérieur,2026-11-28 11:52,2026-11-29,Brasileirão,Coritiba FBC - CR Flamengo,Coritiba FBC,CR Flamengo,Victoire extérieur,1,0.594,,jour,,
-2026-11-28|Betis|Vallecano|Les deux équipes marquent,2026-11-28 11:52,2026-11-28,La Liga,Betis - Vallecano,Betis,Vallecano,Les deux équipes marquent,4,0.593,,jour,,
-2026-11-29|Den Haag|Utrecht|Plus de 2.5 buts,2026-11-28 11:52,2026-11-29,Eredivisie,Den Haag - Utrecht,Den Haag,Utrecht,Plus de 2.5 buts,7,0.592,,jour,,
-2026-11-29|Everton|Liverpool|Les deux équipes marquent,2026-11-28 11:52,2026-11-29,Premier League,Everton - Liverpool,Everton,Liverpool,Les deux équipes marquent,4,0.584,,jour,,
-2026-11-29|Brighton|Newcastle|Les deux équipes marquent,2026-11-28 11:52,2026-11-29,Premier League,Brighton - Newcastle,Brighton,Newcastle,Les deux équipes marquent,4,0.582,,jour,,
-2026-11-28|Nice|Troyes|Victoire domicile,2026-11-28 11:52,2026-11-28,Ligue 1,Nice - Troyes,Nice,Troyes,Victoire domicile,0,0.582,,jour,,
-2026-11-29|Feyenoord|Ajax|X2 (nul ou extérieur),2026-11-28 11:52,2026-11-29,Eredivisie,Feyenoord - Ajax,Feyenoord,Ajax,X2 (nul ou extérieur),3,0.581,,jour,,
-2026-11-29|La Coruna|Barcelona|Les deux équipes marquent,2026-11-28 11:52,2026-11-29,La Liga,La Coruna - Barcelona,La Coruna,Barcelona,Les deux équipes marquent,4,0.578,,jour,,
+2026-11-29|Freiburg|RB Leipzig|1X (domicile ou nul),2026-11-28 11:52,2026-11-29,Bundesliga,Freiburg - RB Leipzig,Freiburg,RB Leipzig,1X (domicile ou nul),2,0.601,1.0,jour,,2-2
+2026-11-29|Standard|Club Brugge|Les deux équipes marquent,2026-11-28 11:52,2026-11-29,Jupiler League,Standard - Club Brugge,Standard,Club Brugge,Les deux équipes marquent,4,0.601,1.0,jour,,3-1
+2026-11-29|Zwolle|AZ Alkmaar|Les deux équipes marquent,2026-11-28 11:52,2026-11-29,Eredivisie,Zwolle - AZ Alkmaar,Zwolle,AZ Alkmaar,Les deux équipes marquent,4,0.597,1.0,jour,,1-1
+2026-11-29|Coritiba FBC|CR Flamengo|Victoire extérieur,2026-11-28 11:52,2026-11-29,Brasileirão,Coritiba FBC - CR Flamengo,Coritiba FBC,CR Flamengo,Victoire extérieur,1,0.594,0.0,jour,,2-2
+2026-11-28|Betis|Vallecano|Les deux équipes marquent,2026-11-28 11:52,2026-11-28,La Liga,Betis - Vallecano,Betis,Vallecano,Les deux équipes marquent,4,0.593,0.0,jour,,0-1
+2026-11-29|Den Haag|Utrecht|Plus de 2.5 buts,2026-11-28 11:52,2026-11-29,Eredivisie,Den Haag - Utrecht,Den Haag,Utrecht,Plus de 2.5 buts,7,0.592,1.0,jour,,3-4
+2026-11-29|Everton|Liverpool|Les deux équipes marquent,2026-11-28 11:52,2026-11-29,Premier League,Everton - Liverpool,Everton,Liverpool,Les deux équipes marquent,4,0.584,1.0,jour,,1-1
+2026-11-29|Brighton|Newcastle|Les deux équipes marquent,2026-11-28 11:52,2026-11-29,Premier League,Brighton - Newcastle,Brighton,Newcastle,Les deux équipes marquent,4,0.582,0.0,jour,,0-1
+2026-11-28|Nice|Troyes|Victoire domicile,2026-11-28 11:52,2026-11-28,Ligue 1,Nice - Troyes,Nice,Troyes,Victoire domicile,0,0.582,1.0,jour,,4-1
+2026-11-29|Feyenoord|Ajax|X2 (nul ou extérieur),2026-11-28 11:52,2026-11-29,Eredivisie,Feyenoord - Ajax,Feyenoord,Ajax,X2 (nul ou extérieur),3,0.581,1.0,jour,,1-1
+2026-11-29|La Coruna|Barcelona|Les deux équipes marquent,2026-11-28 11:52,2026-11-29,La Liga,La Coruna - Barcelona,La Coruna,Barcelona,Les deux équipes marquent,4,0.578,1.0,jour,,1-5
 2026-11-29|Independiente Santa Fe|Atlético Nacional|score,2026-11-28 11:52,2026-11-29,Liga Colombia,Independiente Santa Fe - Atlético Nacional,Independiente Santa Fe,Atlético Nacional,1-1,-1,0.131,1.0,score,,1-1
 2026-11-29|Botafogo FR|EC Bahia|score,2026-11-28 11:52,2026-11-29,Brasileirão,Botafogo FR - EC Bahia,Botafogo FR,EC Bahia,1-1,-1,0.129,0.0,score,,1-2
 2026-11-29|Instituto|River Plate|score,2026-11-28 11:52,2026-11-29,Liga Argentina,Instituto - River Plate,Instituto,River Plate,1-1,-1,0.128,,score,,
-2026-11-29|Sunderland|Tottenham|score,2026-11-28 11:52,2026-11-29,Premier League,Sunderland - Tottenham,Sunderland,Tottenham,1-1,-1,0.126,,score,,
-2026-11-28|Excelsior|Telstar|Moins de 3.5 cartons,2026-11-28 11:52,2026-11-28,Eredivisie,Excelsior - Telstar,Excelsior,Telstar,Moins de 3.5 cartons,-1,0.594,,cartons,,
-2026-11-29|St Truiden|Genk|Moins de 4.5 cartons,2026-11-28 11:52,2026-11-29,Jupiler League,St Truiden - Genk,St Truiden,Genk,Moins de 4.5 cartons,-1,0.586,,cartons,,
-2026-11-28|Cercle Brugge|Mechelen|Moins de 4.5 cartons,2026-11-28 11:52,2026-11-28,Jupiler League,Cercle Brugge - Mechelen,Cercle Brugge,Mechelen,Moins de 4.5 cartons,-1,0.585,,cartons,,
-2026-11-29|Gil Vicente|Estoril|Plus de 3.5 cartons,2026-11-28 11:52,2026-11-29,Liga Portugal,Gil Vicente - Estoril,Gil Vicente,Estoril,Plus de 3.5 cartons,-1,0.581,,cartons,,
-2026-11-28|Frosinone|Parma|Moins de 3.5 cartons,2026-11-28 11:52,2026-11-28,Serie A,Frosinone - Parma,Frosinone,Parma,Moins de 3.5 cartons,-1,0.578,,cartons,,
-2026-11-28|Paderborn|Schalke 04|Moins de 3.5 cartons,2026-11-28 11:52,2026-11-28,Bundesliga,Paderborn - Schalke 04,Paderborn,Schalke 04,Moins de 3.5 cartons,-1,0.577,,cartons,,
-2026-11-28|PSV Eindhoven|Go Ahead Eagles|Moins de 3.5 cartons,2026-11-28 11:52,2026-11-28,Eredivisie,PSV Eindhoven - Go Ahead Eagles,PSV Eindhoven,Go Ahead Eagles,Moins de 3.5 cartons,-1,0.577,,cartons,,
-2026-11-29|Valencia|Osasuna|Plus de 4.5 cartons,2026-11-28 11:52,2026-11-29,La Liga,Valencia - Osasuna,Valencia,Osasuna,Plus de 4.5 cartons,-1,0.574,,cartons,,
-2026-11-28|Guimaraes|Estrela|Moins de 4.5 cartons,2026-11-28 11:52,2026-11-28,Liga Portugal,Guimaraes - Estrela,Guimaraes,Estrela,Moins de 4.5 cartons,-1,0.573,,cartons,,
-2026-11-29|Auxerre|Marseille|Plus de 3.5 cartons,2026-11-28 11:52,2026-11-29,Ligue 1,Auxerre - Marseille,Auxerre,Marseille,Plus de 3.5 cartons,-1,0.572,,cartons,,
-2026-11-29|Lyon|Monaco|Moins de 9.5 corners,2026-11-28 11:52,2026-11-29,Ligue 1,Lyon - Monaco,Lyon,Monaco,Moins de 9.5 corners,-1,0.558,,corners,,
-2026-11-29|Sassuolo|Napoli|Moins de 10.5 corners,2026-11-28 11:52,2026-11-29,Serie A,Sassuolo - Napoli,Sassuolo,Napoli,Moins de 10.5 corners,-1,0.557,,corners,,
-2026-11-29|Celta|Villarreal|Plus de 8.5 corners,2026-11-28 11:52,2026-11-29,La Liga,Celta - Villarreal,Celta,Villarreal,Plus de 8.5 corners,-1,0.557,,corners,,
-2026-11-28|Charleroi|Beveren|Moins de 10.5 corners,2026-11-28 11:52,2026-11-28,Jupiler League,Charleroi - Beveren,Charleroi,Beveren,Moins de 10.5 corners,-1,0.557,,corners,,
-2026-11-28|Academico Viseu|Alverca|Plus de 8.5 corners,2026-11-28 11:52,2026-11-28,Liga Portugal,Academico Viseu - Alverca,Academico Viseu,Alverca,Plus de 8.5 corners,-1,0.557,,corners,,
-2026-11-29|Auxerre|Marseille|Moins de 9.5 corners,2026-11-28 11:52,2026-11-29,Ligue 1,Auxerre - Marseille,Auxerre,Marseille,Moins de 9.5 corners,-1,0.556,,corners,,
-2026-11-29|St Truiden|Genk|Plus de 9.5 corners,2026-11-28 11:52,2026-11-29,Jupiler League,St Truiden - Genk,St Truiden,Genk,Plus de 9.5 corners,-1,0.555,,corners,,
-2026-11-29|Porto|Sp Lisbon|Plus de 8.5 corners,2026-11-28 11:52,2026-11-29,Liga Portugal,Porto - Sp Lisbon,Porto,Sp Lisbon,Plus de 8.5 corners,-1,0.555,,corners,,
-2026-11-29|Feyenoord|Ajax|Plus de 9.5 corners,2026-11-28 11:52,2026-11-29,Eredivisie,Feyenoord - Ajax,Feyenoord,Ajax,Plus de 9.5 corners,-1,0.554,,corners,,
-2026-11-28|Le Mans|Lille|Moins de 9.5 corners,2026-11-28 11:52,2026-11-28,Ligue 1,Le Mans - Lille,Le Mans,Lille,Moins de 9.5 corners,-1,0.553,,corners,,
-2026-11-29|Celta|Villarreal|Plus de 2.5 buts,2026-11-28 16:58,2026-11-29,La Liga,Celta - Villarreal,Celta,Villarreal,Plus de 2.5 buts,7,0.578,,jour,,
-2026-11-29|Valencia|Osasuna|score,2026-11-28 16:58,2026-11-29,La Liga,Valencia - Osasuna,Valencia,Osasuna,1-1,-1,0.125,,score,,
-2026-11-29|Den Haag|Utrecht|Plus de 3.5 cartons,2026-11-28 16:58,2026-11-29,Eredivisie,Den Haag - Utrecht,Den Haag,Utrecht,Plus de 3.5 cartons,-1,0.57,,cartons,,
-2026-11-28|Le Mans|Lille|Moins de 4.5 cartons,2026-11-28 16:58,2026-11-28,Ligue 1,Le Mans - Lille,Le Mans,Lille,Moins de 4.5 cartons,-1,0.57,,cartons,,
-2026-11-29|Crystal Palace|Hull|Moins de 4.5 cartons,2026-11-28 16:58,2026-11-29,Premier League,Crystal Palace - Hull,Crystal Palace,Hull,Moins de 4.5 cartons,-1,0.569,,cartons,,
-2026-11-29|Coritiba FBC|CR Flamengo|Les deux équipes marquent,2026-11-29 17:00,2026-11-29,Brasileirão,Coritiba FBC - CR Flamengo,Coritiba FBC,CR Flamengo,Les deux équipes marquent,4,0.599,,jour,,
+2026-11-29|Sunderland|Tottenham|score,2026-11-28 11:52,2026-11-29,Premier League,Sunderland - Tottenham,Sunderland,Tottenham,1-1,-1,0.126,0.0,score,,0-2
+2026-11-28|Excelsior|Telstar|Moins de 3.5 cartons,2026-11-28 11:52,2026-11-28,Eredivisie,Excelsior - Telstar,Excelsior,Telstar,Moins de 3.5 cartons,-1,0.594,1.0,cartons,,1 cartons
+2026-11-29|St Truiden|Genk|Moins de 4.5 cartons,2026-11-28 11:52,2026-11-29,Jupiler League,St Truiden - Genk,St Truiden,Genk,Moins de 4.5 cartons,-1,0.586,1.0,cartons,,3 cartons
+2026-11-28|Cercle Brugge|Mechelen|Moins de 4.5 cartons,2026-11-28 11:52,2026-11-28,Jupiler League,Cercle Brugge - Mechelen,Cercle Brugge,Mechelen,Moins de 4.5 cartons,-1,0.585,0.0,cartons,,8 cartons
+2026-11-29|Gil Vicente|Estoril|Plus de 3.5 cartons,2026-11-28 11:52,2026-11-29,Liga Portugal,Gil Vicente - Estoril,Gil Vicente,Estoril,Plus de 3.5 cartons,-1,0.581,1.0,cartons,,4 cartons
+2026-11-28|Frosinone|Parma|Moins de 3.5 cartons,2026-11-28 11:52,2026-11-28,Serie A,Frosinone - Parma,Frosinone,Parma,Moins de 3.5 cartons,-1,0.578,0.0,cartons,,4 cartons
+2026-11-28|Paderborn|Schalke 04|Moins de 3.5 cartons,2026-11-28 11:52,2026-11-28,Bundesliga,Paderborn - Schalke 04,Paderborn,Schalke 04,Moins de 3.5 cartons,-1,0.577,1.0,cartons,,2 cartons
+2026-11-28|PSV Eindhoven|Go Ahead Eagles|Moins de 3.5 cartons,2026-11-28 11:52,2026-11-28,Eredivisie,PSV Eindhoven - Go Ahead Eagles,PSV Eindhoven,Go Ahead Eagles,Moins de 3.5 cartons,-1,0.577,1.0,cartons,,0 cartons
+2026-11-29|Valencia|Osasuna|Plus de 4.5 cartons,2026-11-28 11:52,2026-11-29,La Liga,Valencia - Osasuna,Valencia,Osasuna,Plus de 4.5 cartons,-1,0.574,1.0,cartons,,5 cartons
+2026-11-28|Guimaraes|Estrela|Moins de 4.5 cartons,2026-11-28 11:52,2026-11-28,Liga Portugal,Guimaraes - Estrela,Guimaraes,Estrela,Moins de 4.5 cartons,-1,0.573,0.0,cartons,,12 cartons
+2026-11-29|Auxerre|Marseille|Plus de 3.5 cartons,2026-11-28 11:52,2026-11-29,Ligue 1,Auxerre - Marseille,Auxerre,Marseille,Plus de 3.5 cartons,-1,0.572,1.0,cartons,,4 cartons
+2026-11-29|Lyon|Monaco|Moins de 9.5 corners,2026-11-28 11:52,2026-11-29,Ligue 1,Lyon - Monaco,Lyon,Monaco,Moins de 9.5 corners,-1,0.558,1.0,corners,,4 corners
+2026-11-29|Sassuolo|Napoli|Moins de 10.5 corners,2026-11-28 11:52,2026-11-29,Serie A,Sassuolo - Napoli,Sassuolo,Napoli,Moins de 10.5 corners,-1,0.557,0.0,corners,,11 corners
+2026-11-29|Celta|Villarreal|Plus de 8.5 corners,2026-11-28 11:52,2026-11-29,La Liga,Celta - Villarreal,Celta,Villarreal,Plus de 8.5 corners,-1,0.557,0.0,corners,,5 corners
+2026-11-28|Charleroi|Beveren|Moins de 10.5 corners,2026-11-28 11:52,2026-11-28,Jupiler League,Charleroi - Beveren,Charleroi,Beveren,Moins de 10.5 corners,-1,0.557,1.0,corners,,8 corners
+2026-11-28|Academico Viseu|Alverca|Plus de 8.5 corners,2026-11-28 11:52,2026-11-28,Liga Portugal,Academico Viseu - Alverca,Academico Viseu,Alverca,Plus de 8.5 corners,-1,0.557,1.0,corners,,14 corners
+2026-11-29|Auxerre|Marseille|Moins de 9.5 corners,2026-11-28 11:52,2026-11-29,Ligue 1,Auxerre - Marseille,Auxerre,Marseille,Moins de 9.5 corners,-1,0.556,0.0,corners,,14 corners
+2026-11-29|St Truiden|Genk|Plus de 9.5 corners,2026-11-28 11:52,2026-11-29,Jupiler League,St Truiden - Genk,St Truiden,Genk,Plus de 9.5 corners,-1,0.555,0.0,corners,,8 corners
+2026-11-29|Porto|Sp Lisbon|Plus de 8.5 corners,2026-11-28 11:52,2026-11-29,Liga Portugal,Porto - Sp Lisbon,Porto,Sp Lisbon,Plus de 8.5 corners,-1,0.555,0.0,corners,,6 corners
+2026-11-29|Feyenoord|Ajax|Plus de 9.5 corners,2026-11-28 11:52,2026-11-29,Eredivisie,Feyenoord - Ajax,Feyenoord,Ajax,Plus de 9.5 corners,-1,0.554,1.0,corners,,10 corners
+2026-11-28|Le Mans|Lille|Moins de 9.5 corners,2026-11-28 11:52,2026-11-28,Ligue 1,Le Mans - Lille,Le Mans,Lille,Moins de 9.5 corners,-1,0.553,1.0,corners,,9 corners
+2026-11-29|Celta|Villarreal|Plus de 2.5 buts,2026-11-28 16:58,2026-11-29,La Liga,Celta - Villarreal,Celta,Villarreal,Plus de 2.5 buts,7,0.578,1.0,jour,,1-2
+2026-11-29|Valencia|Osasuna|score,2026-11-28 16:58,2026-11-29,La Liga,Valencia - Osasuna,Valencia,Osasuna,1-1,-1,0.125,1.0,score,,1-1
+2026-11-29|Den Haag|Utrecht|Plus de 3.5 cartons,2026-11-28 16:58,2026-11-29,Eredivisie,Den Haag - Utrecht,Den Haag,Utrecht,Plus de 3.5 cartons,-1,0.57,1.0,cartons,,8 cartons
+2026-11-28|Le Mans|Lille|Moins de 4.5 cartons,2026-11-28 16:58,2026-11-28,Ligue 1,Le Mans - Lille,Le Mans,Lille,Moins de 4.5 cartons,-1,0.57,0.0,cartons,,9 cartons
+2026-11-29|Crystal Palace|Hull|Moins de 4.5 cartons,2026-11-28 16:58,2026-11-29,Premier League,Crystal Palace - Hull,Crystal Palace,Hull,Moins de 4.5 cartons,-1,0.569,0.0,cartons,,5 cartons
+2026-11-29|Coritiba FBC|CR Flamengo|Les deux équipes marquent,2026-11-29 17:00,2026-11-29,Brasileirão,Coritiba FBC - CR Flamengo,Coritiba FBC,CR Flamengo,Les deux équipes marquent,4,0.599,1.0,jour,,2-2
 2026-11-30|Cruz Azul|Club Leon|Les deux équipes marquent,2026-11-29 17:00,2026-11-30,Liga MX,Cruz Azul - Club Leon,Cruz Azul,Club Leon,Les deux équipes marquent,4,0.596,,jour,,
-2026-11-29|Roma|Monza|Les deux équipes marquent,2026-11-29 17:00,2026-11-29,Serie A,Roma - Monza,Roma,Monza,Les deux équipes marquent,4,0.576,,jour,,
+2026-11-29|Roma|Monza|Les deux équipes marquent,2026-11-29 17:00,2026-11-29,Serie A,Roma - Monza,Roma,Monza,Les deux équipes marquent,4,0.576,0.0,jour,,4-0
 2026-11-30|Lecce|Atalanta|Victoire extérieur,2026-11-29 17:00,2026-11-30,Serie A,Lecce - Atalanta,Lecce,Atalanta,Victoire extérieur,1,0.576,,jour,,
-2026-11-30|Independiente Medellín|Once Caldas|X2 (nul ou extérieur),2026-11-29 17:00,2026-11-30,Liga Colombia,Independiente Medellín - Once Caldas,Independiente Medellín,Once Caldas,X2 (nul ou extérieur),3,0.551,,jour,,
-2026-11-29|Dortmund|Leverkusen|X2 (nul ou extérieur),2026-11-29 17:00,2026-11-29,Bundesliga,Dortmund - Leverkusen,Dortmund,Leverkusen,X2 (nul ou extérieur),3,0.547,,jour,,
-2026-11-29|Toulouse|Rennes|Plus de 2.5 buts,2026-11-29 17:00,2026-11-29,Ligue 1,Toulouse - Rennes,Toulouse,Rennes,Plus de 2.5 buts,7,0.546,,jour,,
+2026-11-30|Independiente Medellín|Once Caldas|X2 (nul ou extérieur),2026-11-29 17:00,2026-11-30,Liga Colombia,Independiente Medellín - Once Caldas,Independiente Medellín,Once Caldas,X2 (nul ou extérieur),3,0.551,0.0,jour,,1-0
+2026-11-29|Dortmund|Leverkusen|X2 (nul ou extérieur),2026-11-29 17:00,2026-11-29,Bundesliga,Dortmund - Leverkusen,Dortmund,Leverkusen,X2 (nul ou extérieur),3,0.547,1.0,jour,,1-2
+2026-11-29|Toulouse|Rennes|Plus de 2.5 buts,2026-11-29 17:00,2026-11-29,Ligue 1,Toulouse - Rennes,Toulouse,Rennes,Plus de 2.5 buts,7,0.546,1.0,jour,,3-2
 2026-11-30|Espanol|Getafe|Pas les deux équipes qui marquent,2026-11-29 17:00,2026-11-30,La Liga,Espanol - Getafe,Espanol,Getafe,Pas les deux équipes qui marquent,5,0.541,,jour,,
-2026-11-29|Nijmegen|Twente|Victoire extérieur,2026-11-29 17:00,2026-11-29,Eredivisie,Nijmegen - Twente,Nijmegen,Twente,Victoire extérieur,1,0.54,,jour,,
-2026-11-29|Mirassol FC|CA Paranaense|Plus de 2.5 buts,2026-11-29 17:00,2026-11-29,Brasileirão,Mirassol FC - CA Paranaense,Mirassol FC,CA Paranaense,Plus de 2.5 buts,7,0.54,,jour,,
-2026-11-29|St. Gilloise|Gent|Les deux équipes marquent,2026-11-29 17:00,2026-11-29,Jupiler League,St. Gilloise - Gent,St. Gilloise,Gent,Les deux équipes marquent,4,0.531,,jour,,
+2026-11-29|Nijmegen|Twente|Victoire extérieur,2026-11-29 17:00,2026-11-29,Eredivisie,Nijmegen - Twente,Nijmegen,Twente,Victoire extérieur,1,0.54,1.0,jour,,0-1
+2026-11-29|Mirassol FC|CA Paranaense|Plus de 2.5 buts,2026-11-29 17:00,2026-11-29,Brasileirão,Mirassol FC - CA Paranaense,Mirassol FC,CA Paranaense,Plus de 2.5 buts,7,0.54,1.0,jour,,3-0
+2026-11-29|St. Gilloise|Gent|Les deux équipes marquent,2026-11-29 17:00,2026-11-29,Jupiler League,St. Gilloise - Gent,St. Gilloise,Gent,Les deux équipes marquent,4,0.531,1.0,jour,,3-1
 2026-11-30|Besiktas|Galatasaray|X2 (nul ou extérieur),2026-11-29 17:00,2026-11-30,Süper Lig,Besiktas - Galatasaray,Besiktas,Galatasaray,X2 (nul ou extérieur),3,0.526,,jour,,
-2026-11-30|Independiente Medellín|Once Caldas|score,2026-11-29 17:00,2026-11-30,Liga Colombia,Independiente Medellín - Once Caldas,Independiente Medellín,Once Caldas,1-0,-1,0.136,,score,,
+2026-11-30|Independiente Medellín|Once Caldas|score,2026-11-29 17:00,2026-11-30,Liga Colombia,Independiente Medellín - Once Caldas,Independiente Medellín,Once Caldas,1-0,-1,0.136,1.0,score,,1-0
 2026-11-30|Espanol|Getafe|score,2026-11-29 17:00,2026-11-30,La Liga,Espanol - Getafe,Espanol,Getafe,1-0,-1,0.129,,score,,
 2026-11-30|Boca Juniors|Gimnasia L.P.|score,2026-11-29 17:00,2026-11-30,Liga Argentina,Boca Juniors - Gimnasia L.P.,Boca Juniors,Gimnasia L.P.,1-0,-1,0.126,,score,,
-2026-11-29|EC Vitória|Santos FC|score,2026-11-29 17:00,2026-11-29,Brasileirão,EC Vitória - Santos FC,EC Vitória,Santos FC,1-1,-1,0.125,,score,,
-2026-11-29|SC Corinthians Paulista|Grêmio FBPA|score,2026-11-29 17:00,2026-11-29,Brasileirão,SC Corinthians Paulista - Grêmio FBPA,SC Corinthians Paulista,Grêmio FBPA,1-1,-1,0.125,,score,,
+2026-11-29|EC Vitória|Santos FC|score,2026-11-29 17:00,2026-11-29,Brasileirão,EC Vitória - Santos FC,EC Vitória,Santos FC,1-1,-1,0.125,0.0,score,,2-3
+2026-11-29|SC Corinthians Paulista|Grêmio FBPA|score,2026-11-29 17:00,2026-11-29,Brasileirão,SC Corinthians Paulista - Grêmio FBPA,SC Corinthians Paulista,Grêmio FBPA,1-1,-1,0.125,0.0,score,,3-1
 2026-11-30|Benfica|Famalicao|Moins de 4.5 cartons,2026-11-29 17:00,2026-11-30,Liga Portugal,Benfica - Famalicao,Benfica,Famalicao,Moins de 4.5 cartons,-1,0.572,,cartons,,
-2026-11-29|Dortmund|Leverkusen|Moins de 4.5 cartons,2026-11-29 17:00,2026-11-29,Bundesliga,Dortmund - Leverkusen,Dortmund,Leverkusen,Moins de 4.5 cartons,-1,0.569,,cartons,,
+2026-11-29|Dortmund|Leverkusen|Moins de 4.5 cartons,2026-11-29 17:00,2026-11-29,Bundesliga,Dortmund - Leverkusen,Dortmund,Leverkusen,Moins de 4.5 cartons,-1,0.569,1.0,cartons,,3 cartons
 2026-11-30|Espanol|Getafe|Plus de 4.5 cartons,2026-11-29 17:00,2026-11-30,La Liga,Espanol - Getafe,Espanol,Getafe,Plus de 4.5 cartons,-1,0.567,,cartons,,
-2026-11-29|Nijmegen|Twente|Plus de 3.5 cartons,2026-11-29 17:00,2026-11-29,Eredivisie,Nijmegen - Twente,Nijmegen,Twente,Plus de 3.5 cartons,-1,0.565,,cartons,,
+2026-11-29|Nijmegen|Twente|Plus de 3.5 cartons,2026-11-29 17:00,2026-11-29,Eredivisie,Nijmegen - Twente,Nijmegen,Twente,Plus de 3.5 cartons,-1,0.565,1.0,cartons,,8 cartons
 2026-11-30|Casa Pia|Sp Braga|Moins de 4.5 cartons,2026-11-29 17:00,2026-11-30,Liga Portugal,Casa Pia - Sp Braga,Casa Pia,Sp Braga,Moins de 4.5 cartons,-1,0.564,,cartons,,
 2026-11-30|Goztep|Trabzonspor|Moins de 4.5 cartons,2026-11-29 17:00,2026-11-30,Süper Lig,Goztep - Trabzonspor,Goztep,Trabzonspor,Moins de 4.5 cartons,-1,0.56,,cartons,,
 2026-11-30|Besiktas|Galatasaray|Moins de 4.5 cartons,2026-11-29 17:00,2026-11-30,Süper Lig,Besiktas - Galatasaray,Besiktas,Galatasaray,Moins de 4.5 cartons,-1,0.552,,cartons,,
-2026-11-29|Arsenal|Man City|Plus de 3.5 cartons,2026-11-29 17:00,2026-11-29,Premier League,Arsenal - Man City,Arsenal,Man City,Plus de 3.5 cartons,-1,0.548,,cartons,,
-2026-11-29|Porto|Sp Lisbon|Moins de 4.5 cartons,2026-11-29 17:00,2026-11-29,Liga Portugal,Porto - Sp Lisbon,Porto,Sp Lisbon,Moins de 4.5 cartons,-1,0.537,,cartons,,
+2026-11-29|Arsenal|Man City|Plus de 3.5 cartons,2026-11-29 17:00,2026-11-29,Premier League,Arsenal - Man City,Arsenal,Man City,Plus de 3.5 cartons,-1,0.548,1.0,cartons,,8 cartons
+2026-11-29|Porto|Sp Lisbon|Moins de 4.5 cartons,2026-11-29 17:00,2026-11-29,Liga Portugal,Porto - Sp Lisbon,Porto,Sp Lisbon,Moins de 4.5 cartons,-1,0.537,1.0,cartons,,3 cartons
 2026-11-30|Benfica|Famalicao|Plus de 9.5 corners,2026-11-29 17:00,2026-11-30,Liga Portugal,Benfica - Famalicao,Benfica,Famalicao,Plus de 9.5 corners,-1,0.553,,corners,,
-2026-11-29|Gil Vicente|Estoril|Moins de 9.5 corners,2026-11-29 17:00,2026-11-29,Liga Portugal,Gil Vicente - Estoril,Gil Vicente,Estoril,Moins de 9.5 corners,-1,0.551,,corners,,
+2026-11-29|Gil Vicente|Estoril|Moins de 9.5 corners,2026-11-29 17:00,2026-11-29,Liga Portugal,Gil Vicente - Estoril,Gil Vicente,Estoril,Moins de 9.5 corners,-1,0.551,1.0,corners,,9 corners
 2026-11-30|Lecce|Atalanta|Moins de 10.5 corners,2026-11-29 17:00,2026-11-30,Serie A,Lecce - Atalanta,Lecce,Atalanta,Moins de 10.5 corners,-1,0.55,,corners,,
-2026-11-29|Standard|Club Brugge|Moins de 10.5 corners,2026-11-29 17:00,2026-11-29,Jupiler League,Standard - Club Brugge,Standard,Club Brugge,Moins de 10.5 corners,-1,0.549,,corners,,
+2026-11-29|Standard|Club Brugge|Moins de 10.5 corners,2026-11-29 17:00,2026-11-29,Jupiler League,Standard - Club Brugge,Standard,Club Brugge,Moins de 10.5 corners,-1,0.549,0.0,corners,,14 corners
 2026-11-30|Besiktas|Galatasaray|Plus de 9.5 corners,2026-11-29 17:00,2026-11-30,Süper Lig,Besiktas - Galatasaray,Besiktas,Galatasaray,Plus de 9.5 corners,-1,0.545,,corners,,
 2026-11-30|Goztep|Trabzonspor|Moins de 9.5 corners,2026-11-29 17:00,2026-11-30,Süper Lig,Goztep - Trabzonspor,Goztep,Trabzonspor,Moins de 9.5 corners,-1,0.543,,corners,,
-2026-11-29|St. Gilloise|Gent|Plus de 9.5 corners,2026-11-29 17:00,2026-11-29,Jupiler League,St. Gilloise - Gent,St. Gilloise,Gent,Plus de 9.5 corners,-1,0.542,,corners,,
+2026-11-29|St. Gilloise|Gent|Plus de 9.5 corners,2026-11-29 17:00,2026-11-29,Jupiler League,St. Gilloise - Gent,St. Gilloise,Gent,Plus de 9.5 corners,-1,0.542,0.0,corners,,9 corners
+2026-11-30|Benfica|Famalicao|Pas les deux équipes qui marquent,2026-11-30 20:57,2026-11-30,Liga Portugal,Benfica - Famalicao,Benfica,Famalicao,Pas les deux équipes qui marquent,5,0.507,,jour,,
+2026-11-30|Casa Pia|Sp Braga|Moins de 2.5 buts,2026-11-30 20:57,2026-11-30,Liga Portugal,Casa Pia - Sp Braga,Casa Pia,Sp Braga,Moins de 2.5 buts,8,0.501,,jour,,
+2026-11-30|Casa Pia|Sp Braga|score,2026-11-30 20:57,2026-11-30,Liga Portugal,Casa Pia - Sp Braga,Casa Pia,Sp Braga,0-1,-1,0.118,,score,,
+2026-11-30|Benfica|Famalicao|score,2026-11-30 20:57,2026-11-30,Liga Portugal,Benfica - Famalicao,Benfica,Famalicao,2-0,-1,0.105,,score,,
+2026-11-30|Casa Pia|Sp Braga|Moins de 9.5 corners,2026-11-30 20:57,2026-11-30,Liga Portugal,Casa Pia - Sp Braga,Casa Pia,Sp Braga,Moins de 9.5 corners,-1,0.54,,corners,,
+2026-11-30|Espanol|Getafe|Plus de 9.5 corners,2026-11-30 20:57,2026-11-30,La Liga,Espanol - Getafe,Espanol,Getafe,Plus de 9.5 corners,-1,0.501,,corners,,
