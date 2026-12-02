@@ -1,74 +1,218 @@
 {
- "genere": "30/11/2026 à 20:57",
+ "genere": "02/12/2026 à 04:58",
  "seuil": 50,
  "mode_cotes": false,
  "mode_cotes_stats": [
   {
    "seuil": 55,
-   "paris": 7949,
+   "paris": 7959,
    "par_jour": 11.7,
    "taux": 57.0
   },
   {
    "seuil": 60,
-   "paris": 5227,
+   "paris": 5236,
    "par_jour": 8.5,
    "taux": 62.2
   },
   {
    "seuil": 65,
-   "paris": 3375,
+   "paris": 3382,
    "par_jour": 6.2,
-   "taux": 65.5
+   "taux": 65.4
   },
   {
    "seuil": 70,
-   "paris": 2128,
+   "paris": 2129,
    "par_jour": 4.5,
    "taux": 69.5
   },
   {
    "seuil": 75,
-   "paris": 1375,
+   "paris": 1376,
    "par_jour": 3.4,
    "taux": 76.0
   }
  ],
  "offre": [
   {
-   "jour": "2026-11-30",
-   "heure": "21:00",
+   "jour": "2026-12-03",
+   "heure": "01:30",
+   "ligue": "Brasileirão",
+   "match": "CR Flamengo - Chapecoense AF",
+   "home": "CR Flamengo",
+   "away": "Chapecoense AF",
+   "pari": "Les deux équipes marquent",
+   "k": 4,
+   "p": 0.643,
+   "fam": "fd"
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "21:30",
    "ligue": "La Liga",
-   "match": "Espanol - Getafe",
-   "home": "Espanol",
-   "away": "Getafe",
+   "match": "Barcelona - Ath Madrid",
+   "home": "Barcelona",
+   "away": "Ath Madrid",
+   "pari": "Les deux équipes marquent",
+   "k": 4,
+   "p": 0.642,
+   "fam": "uk_odds"
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "19:00",
+   "ligue": "La Liga",
+   "match": "Sociedad - Real Madrid",
+   "home": "Sociedad",
+   "away": "Real Madrid",
+   "pari": "Les deux équipes marquent",
+   "k": 4,
+   "p": 0.623,
+   "fam": "uk_odds"
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "21:15",
+   "ligue": "Premier League",
+   "match": "Newcastle - Man United",
+   "home": "Newcastle",
+   "away": "Man United",
+   "pari": "X2 (nul ou extérieur)",
+   "k": 3,
+   "p": 0.612,
+   "fam": "uk_odds"
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "20:30",
+   "ligue": "Premier League",
+   "match": "Man City - Leeds",
+   "home": "Man City",
+   "away": "Leeds",
+   "pari": "Les deux équipes marquent",
+   "k": 4,
+   "p": 0.603,
+   "fam": "uk_odds"
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "20:30",
+   "ligue": "Premier League",
+   "match": "Chelsea - Crystal Palace",
+   "home": "Chelsea",
+   "away": "Crystal Palace",
+   "pari": "Les deux équipes marquent",
+   "k": 4,
+   "p": 0.592,
+   "fam": "uk_odds"
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "21:15",
+   "ligue": "Premier League",
+   "match": "Bournemouth - Brighton",
+   "home": "Bournemouth",
+   "away": "Brighton",
+   "pari": "Plus de 2.5 buts",
+   "k": 7,
+   "p": 0.57,
+   "fam": "uk_odds"
+  },
+  {
+   "jour": "2026-12-03",
+   "heure": "21:00",
+   "ligue": "Premier League",
+   "match": "Tottenham - Fulham",
+   "home": "Tottenham",
+   "away": "Fulham",
+   "pari": "Plus de 2.5 buts",
+   "k": 7,
+   "p": 0.566,
+   "fam": "uk_odds"
+  },
+  {
+   "jour": "2026-12-03",
+   "heure": "01:30",
+   "ligue": "Brasileirão",
+   "match": "CR Vasco da Gama - EC Vitória",
+   "home": "CR Vasco da Gama",
+   "away": "EC Vitória",
+   "pari": "Les deux équipes marquent",
+   "k": 4,
+   "p": 0.565,
+   "fam": "fd"
+  },
+  {
+   "jour": "2026-12-03",
+   "heure": "01:30",
+   "ligue": "Brasileirão",
+   "match": "Cruzeiro EC - SC Internacional",
+   "home": "Cruzeiro EC",
+   "away": "SC Internacional",
+   "pari": "Les deux équipes marquent",
+   "k": 4,
+   "p": 0.55,
+   "fam": "fd"
+  },
+  {
+   "jour": "2026-12-03",
+   "heure": "01:30",
+   "ligue": "Brasileirão",
+   "match": "Grêmio FBPA - Mirassol FC",
+   "home": "Grêmio FBPA",
+   "away": "Mirassol FC",
    "pari": "Pas les deux équipes qui marquent",
    "k": 5,
+   "p": 0.548,
+   "fam": "fd"
+  },
+  {
+   "jour": "2026-12-03",
+   "heure": "01:30",
+   "ligue": "Brasileirão",
+   "match": "SE Palmeiras - Coritiba FBC",
+   "home": "SE Palmeiras",
+   "away": "Coritiba FBC",
+   "pari": "Pas les deux équipes qui marquent",
+   "k": 5,
+   "p": 0.542,
+   "fam": "fd"
+  },
+  {
+   "jour": "2026-12-03",
+   "heure": "01:30",
+   "ligue": "Brasileirão",
+   "match": "Santos FC - Botafogo FR",
+   "home": "Santos FC",
+   "away": "Botafogo FR",
+   "pari": "Les deux équipes marquent",
+   "k": 4,
    "p": 0.539,
-   "fam": "uk_odds"
+   "fam": "fd"
   },
   {
-   "jour": "2026-11-30",
-   "heure": "21:15",
-   "ligue": "Liga Portugal",
-   "match": "Benfica - Famalicao",
-   "home": "Benfica",
-   "away": "Famalicao",
+   "jour": "2026-12-03",
+   "heure": "00:20",
+   "ligue": "Liga Colombia",
+   "match": "Once Caldas - Independiente Medellín",
+   "home": "Once Caldas",
+   "away": "Independiente Medellín",
    "pari": "Pas les deux équipes qui marquent",
    "k": 5,
-   "p": 0.507,
-   "fam": "uk_odds"
+   "p": 0.537,
+   "fam": "am"
   },
   {
-   "jour": "2026-11-30",
+   "jour": "2026-12-02",
    "heure": "21:15",
-   "ligue": "Liga Portugal",
-   "match": "Casa Pia - Sp Braga",
-   "home": "Casa Pia",
-   "away": "Sp Braga",
-   "pari": "Moins de 2.5 buts",
-   "k": 8,
-   "p": 0.501,
+   "ligue": "Premier League",
+   "match": "Aston Villa - Everton",
+   "home": "Aston Villa",
+   "away": "Everton",
+   "pari": "X2 (nul ou extérieur)",
+   "k": 3,
+   "p": 0.536,
    "fam": "uk_odds"
   }
  ],
@@ -77,14 +221,14 @@
  "stats": [
   {
    "label": "Championnats avec cotes",
-   "matchs": 6837,
-   "paris": 6837,
+   "matchs": 6844,
+   "paris": 6844,
    "taux": 53.9
   },
   {
    "label": "Championnats sans cotes",
-   "matchs": 6842,
-   "paris": 6842,
+   "matchs": 6849,
+   "paris": 6849,
    "taux": 52.5
   },
   {
@@ -101,165 +245,377 @@
   },
   {
    "label": "Argentine, Mexique, Colombie",
-   "matchs": 3201,
-   "paris": 3201,
-   "taux": 51.8
+   "matchs": 3211,
+   "paris": 3211,
+   "taux": 51.9
   }
  ],
  "scores": [
   {
-   "jour": "2026-11-30",
-   "heure": "21:00",
-   "ligue": "La Liga",
-   "match": "Espanol - Getafe",
-   "home": "Espanol",
-   "away": "Getafe",
+   "jour": "2026-12-03",
+   "heure": "00:20",
+   "ligue": "Liga Colombia",
+   "match": "Once Caldas - Independiente Medellín",
+   "home": "Once Caldas",
+   "away": "Independiente Medellín",
    "score": "1-1",
-   "p": 0.128,
+   "p": 0.133,
    "alt": [
     [
      "1-0",
-     0.128
+     0.125
     ],
     [
      "0-1",
+     0.113
+    ]
+   ],
+   "buts": 2.2
+  },
+  {
+   "jour": "2026-12-03",
+   "heure": "01:30",
+   "ligue": "Brasileirão",
+   "match": "Grêmio FBPA - Mirassol FC",
+   "home": "Grêmio FBPA",
+   "away": "Mirassol FC",
+   "score": "1-1",
+   "p": 0.131,
+   "alt": [
+    [
+     "1-0",
+     0.115
+    ],
+    [
+     "0-1",
+     0.107
+    ]
+   ],
+   "buts": 2.4
+  },
+  {
+   "jour": "2026-12-03",
+   "heure": "01:30",
+   "ligue": "Brasileirão",
+   "match": "SE Palmeiras - Coritiba FBC",
+   "home": "SE Palmeiras",
+   "away": "Coritiba FBC",
+   "score": "2-0",
+   "p": 0.131,
+   "alt": [
+    [
+     "1-0",
+     0.13
+    ],
+    [
+     "2-1",
+     0.095
+    ]
+   ],
+   "buts": 2.7
+  },
+  {
+   "jour": "2026-12-03",
+   "heure": "01:30",
+   "ligue": "Brasileirão",
+   "match": "EC Bahia - CA Mineiro",
+   "home": "EC Bahia",
+   "away": "CA Mineiro",
+   "score": "1-0",
+   "p": 0.129,
+   "alt": [
+    [
+     "1-1",
+     0.125
+    ],
+    [
+     "2-0",
      0.094
     ]
    ],
    "buts": 2.4
   },
   {
-   "jour": "2026-11-30",
-   "heure": "21:15",
-   "ligue": "Liga Portugal",
-   "match": "Casa Pia - Sp Braga",
-   "home": "Casa Pia",
-   "away": "Sp Braga",
-   "score": "0-1",
-   "p": 0.118,
+   "jour": "2026-12-03",
+   "heure": "01:30",
+   "ligue": "Brasileirão",
+   "match": "RB Bragantino - Fluminense FC",
+   "home": "RB Bragantino",
+   "away": "Fluminense FC",
+   "score": "1-1",
+   "p": 0.128,
    "alt": [
     [
-     "1-1",
-     0.113
+     "1-0",
+     0.106
     ],
     [
-     "0-2",
-     0.102
+     "0-1",
+     0.1
     ]
    ],
-   "buts": 2.7
-  },
-  {
-   "jour": "2026-11-30",
-   "heure": "21:15",
-   "ligue": "Liga Portugal",
-   "match": "Benfica - Famalicao",
-   "home": "Benfica",
-   "away": "Famalicao",
-   "score": "2-0",
-   "p": 0.105,
-   "alt": [
-    [
-     "3-0",
-     0.094
-    ],
-    [
-     "2-1",
-     0.089
-    ]
-   ],
-   "buts": 3.5
+   "buts": 2.5
   }
  ],
  "scores_stat": {
-  "paris": 7519,
+  "paris": 7537,
   "taux": 14.2,
   "base": 12.7
  },
  "corners": [
   {
-   "jour": "2026-11-30",
-   "heure": "21:15",
-   "ligue": "Liga Portugal",
-   "match": "Benfica - Famalicao",
-   "home": "Benfica",
-   "away": "Famalicao",
-   "pari": "Plus de 9.5 corners",
-   "p": 0.553,
+   "jour": "2026-12-02",
+   "heure": "19:00",
+   "ligue": "La Liga",
+   "match": "Sociedad - Real Madrid",
+   "home": "Sociedad",
+   "away": "Real Madrid",
+   "pari": "Moins de 10.5 corners",
+   "p": 0.558,
    "mu": 10.2
   },
   {
-   "jour": "2026-11-30",
+   "jour": "2026-12-02",
    "heure": "21:15",
-   "ligue": "Liga Portugal",
-   "match": "Casa Pia - Sp Braga",
-   "home": "Casa Pia",
-   "away": "Sp Braga",
-   "pari": "Moins de 9.5 corners",
-   "p": 0.54,
-   "mu": 9.4
+   "ligue": "Premier League",
+   "match": "Bournemouth - Brighton",
+   "home": "Bournemouth",
+   "away": "Brighton",
+   "pari": "Plus de 8.5 corners",
+   "p": 0.556,
+   "mu": 9.2
   },
   {
-   "jour": "2026-11-30",
-   "heure": "21:00",
-   "ligue": "La Liga",
-   "match": "Espanol - Getafe",
-   "home": "Espanol",
-   "away": "Getafe",
+   "jour": "2026-12-02",
+   "heure": "21:15",
+   "ligue": "Premier League",
+   "match": "Aston Villa - Everton",
+   "home": "Aston Villa",
+   "away": "Everton",
    "pari": "Plus de 9.5 corners",
+   "p": 0.536,
+   "mu": 10.0
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "20:30",
+   "ligue": "Premier League",
+   "match": "Chelsea - Crystal Palace",
+   "home": "Chelsea",
+   "away": "Crystal Palace",
+   "pari": "Moins de 10.5 corners",
+   "p": 0.527,
+   "mu": 10.5
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "20:30",
+   "ligue": "Premier League",
+   "match": "Liverpool - Sunderland",
+   "home": "Liverpool",
+   "away": "Sunderland",
+   "pari": "Plus de 9.5 corners",
+   "p": 0.524,
+   "mu": 9.9
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "21:30",
+   "ligue": "La Liga",
+   "match": "Barcelona - Ath Madrid",
+   "home": "Barcelona",
+   "away": "Ath Madrid",
+   "pari": "Moins de 9.5 corners",
+   "p": 0.519,
+   "mu": 9.6
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "21:15",
+   "ligue": "Premier League",
+   "match": "Newcastle - Man United",
+   "home": "Newcastle",
+   "away": "Man United",
+   "pari": "Plus de 9.5 corners",
+   "p": 0.517,
+   "mu": 9.9
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "20:30",
+   "ligue": "Premier League",
+   "match": "Hull - Nott'm Forest",
+   "home": "Hull",
+   "away": "Nott'm Forest",
+   "pari": "Moins de 9.5 corners",
+   "p": 0.514,
+   "mu": 9.6
+  },
+  {
+   "jour": "2026-12-03",
+   "heure": "21:00",
+   "ligue": "Premier League",
+   "match": "Tottenham - Fulham",
+   "home": "Tottenham",
+   "away": "Fulham",
+   "pari": "Plus de 9.5 corners",
+   "p": 0.512,
+   "mu": 9.8
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "20:30",
+   "ligue": "Premier League",
+   "match": "Man City - Leeds",
+   "home": "Man City",
+   "away": "Leeds",
+   "pari": "Moins de 9.5 corners",
    "p": 0.501,
    "mu": 9.7
   }
  ],
  "cartons": [
   {
-   "jour": "2026-11-30",
-   "heure": "21:15",
-   "ligue": "Liga Portugal",
-   "match": "Benfica - Famalicao",
-   "home": "Benfica",
-   "away": "Famalicao",
+   "jour": "2026-12-02",
+   "heure": "19:00",
+   "ligue": "La Liga",
+   "match": "Sociedad - Real Madrid",
+   "home": "Sociedad",
+   "away": "Real Madrid",
    "pari": "Moins de 4.5 cartons",
-   "p": 0.573,
+   "p": 0.583,
    "mu": 4.3
   },
   {
-   "jour": "2026-11-30",
-   "heure": "21:00",
-   "ligue": "La Liga",
-   "match": "Espanol - Getafe",
-   "home": "Espanol",
-   "away": "Getafe",
-   "pari": "Plus de 4.5 cartons",
-   "p": 0.568,
-   "mu": 5.2
+   "jour": "2026-12-02",
+   "heure": "20:30",
+   "ligue": "Premier League",
+   "match": "Hull - Nott'm Forest",
+   "home": "Hull",
+   "away": "Nott'm Forest",
+   "pari": "Moins de 4.5 cartons",
+   "p": 0.574,
+   "mu": 4.3
   },
   {
-   "jour": "2026-11-30",
+   "jour": "2026-12-02",
+   "heure": "20:30",
+   "ligue": "Premier League",
+   "match": "Liverpool - Sunderland",
+   "home": "Liverpool",
+   "away": "Sunderland",
+   "pari": "Moins de 4.5 cartons",
+   "p": 0.574,
+   "mu": 4.3
+  },
+  {
+   "jour": "2026-12-02",
    "heure": "21:15",
-   "ligue": "Liga Portugal",
-   "match": "Casa Pia - Sp Braga",
-   "home": "Casa Pia",
-   "away": "Sp Braga",
+   "ligue": "Premier League",
+   "match": "Bournemouth - Brighton",
+   "home": "Bournemouth",
+   "away": "Brighton",
+   "pari": "Moins de 5.5 cartons",
+   "p": 0.572,
+   "mu": 5.3
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "21:30",
+   "ligue": "La Liga",
+   "match": "Barcelona - Ath Madrid",
+   "home": "Barcelona",
+   "away": "Ath Madrid",
+   "pari": "Moins de 4.5 cartons",
+   "p": 0.568,
+   "mu": 4.4
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "21:15",
+   "ligue": "Premier League",
+   "match": "Brentford - Arsenal",
+   "home": "Brentford",
+   "away": "Arsenal",
    "pari": "Moins de 4.5 cartons",
    "p": 0.563,
    "mu": 4.4
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "21:15",
+   "ligue": "Premier League",
+   "match": "Newcastle - Man United",
+   "home": "Newcastle",
+   "away": "Man United",
+   "pari": "Moins de 5.5 cartons",
+   "p": 0.555,
+   "mu": 5.4
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "21:15",
+   "ligue": "Premier League",
+   "match": "Aston Villa - Everton",
+   "home": "Aston Villa",
+   "away": "Everton",
+   "pari": "Plus de 3.5 cartons",
+   "p": 0.554,
+   "mu": 4.0
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "20:30",
+   "ligue": "Premier League",
+   "match": "Chelsea - Crystal Palace",
+   "home": "Chelsea",
+   "away": "Crystal Palace",
+   "pari": "Plus de 3.5 cartons",
+   "p": 0.534,
+   "mu": 3.9
+  },
+  {
+   "jour": "2026-12-02",
+   "heure": "20:30",
+   "ligue": "Premier League",
+   "match": "Man City - Leeds",
+   "home": "Man City",
+   "away": "Leeds",
+   "pari": "Plus de 3.5 cartons",
+   "p": 0.524,
+   "mu": 3.9
   }
  ],
  "cc_stat": {
   "corners": {
-   "paris": 3205,
+   "paris": 3212,
    "taux": 52.6
   },
   "cartons": {
-   "paris": 3205,
-   "taux": 56.0
+   "paris": 3212,
+   "taux": 56.1
   }
  },
  "bilan": {
-  "n": 285,
-  "gagnes": 231,
+  "n": 292,
+  "gagnes": 238,
   "recent": [
+   {
+    "jour": "2026-11-30",
+    "match": "Cruz Azul - Club Leon",
+    "pari": "Les deux équipes marquent",
+    "p": 0.596,
+    "reel": "2-2",
+    "ok": true
+   },
+   {
+    "jour": "2026-11-30",
+    "match": "Lecce - Atalanta",
+    "pari": "Victoire extérieur",
+    "p": 0.576,
+    "reel": "1-2",
+    "ok": true
+   },
    {
     "jour": "2026-11-30",
     "match": "Independiente Medellín - Once Caldas",
@@ -267,6 +623,38 @@
     "p": 0.551,
     "reel": "1-0",
     "ok": false
+   },
+   {
+    "jour": "2026-11-30",
+    "match": "Espanol - Getafe",
+    "pari": "Pas les deux équipes qui marquent",
+    "p": 0.541,
+    "reel": "0-0",
+    "ok": true
+   },
+   {
+    "jour": "2026-11-30",
+    "match": "Besiktas - Galatasaray",
+    "pari": "X2 (nul ou extérieur)",
+    "p": 0.526,
+    "reel": "1-1",
+    "ok": true
+   },
+   {
+    "jour": "2026-11-30",
+    "match": "Benfica - Famalicao",
+    "pari": "Pas les deux équipes qui marquent",
+    "p": 0.507,
+    "reel": "4-0",
+    "ok": true
+   },
+   {
+    "jour": "2026-11-30",
+    "match": "Casa Pia - Sp Braga",
+    "pari": "Moins de 2.5 buts",
+    "p": 0.501,
+    "reel": "1-1",
+    "ok": true
    },
    {
     "jour": "2026-11-29",
@@ -289,8 +677,8 @@
     "match": "Atlas - Toluca",
     "pari": "1X (domicile ou nul)",
     "p": 0.605,
-    "reel": "",
-    "ok": null
+    "reel": "2-2",
+    "ok": true
    },
    {
     "jour": "2026-11-29",
@@ -531,63 +919,31 @@
     "p": 0.593,
     "reel": "0-1",
     "ok": false
-   },
-   {
-    "jour": "2026-11-28",
-    "match": "Nice - Troyes",
-    "pari": "Victoire domicile",
-    "p": 0.582,
-    "reel": "4-1",
-    "ok": true
-   },
-   {
-    "jour": "2026-11-27",
-    "match": "Levante - Santander",
-    "pari": "Plus de 1.5 buts",
-    "p": 0.877,
-    "reel": "1-3",
-    "ok": true
-   },
-   {
-    "jour": "2026-11-27",
-    "match": "Groningen - Willem II",
-    "pari": "Plus de 1.5 buts",
-    "p": 0.834,
-    "reel": "1-1",
-    "ok": true
-   },
-   {
-    "jour": "2026-11-27",
-    "match": "Club Leon - Cruz Azul",
-    "pari": "Plus de 1.5 buts",
-    "p": 0.833,
-    "reel": "0-4",
-    "ok": true
-   },
-   {
-    "jour": "2026-11-27",
-    "match": "Werder Bremen - M'gladbach",
-    "pari": "1X (domicile ou nul)",
-    "p": 0.827,
-    "reel": "3-3",
-    "ok": true
-   },
-   {
-    "jour": "2026-11-27",
-    "match": "Oud-Heverlee Leuven - Kortrijk",
-    "pari": "Plus de 1.5 buts",
-    "p": 0.815,
-    "reel": "2-2",
-    "ok": true
    }
   ],
-  "en_attente": 14
+  "en_attente": 22
  },
  "bilans": {
   "jour": {
-   "n": 285,
-   "gagnes": 231,
+   "n": 292,
+   "gagnes": 238,
    "recent": [
+    {
+     "jour": "2026-11-30",
+     "match": "Cruz Azul - Club Leon",
+     "pari": "Les deux équipes marquent",
+     "p": 0.596,
+     "reel": "2-2",
+     "ok": true
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Lecce - Atalanta",
+     "pari": "Victoire extérieur",
+     "p": 0.576,
+     "reel": "1-2",
+     "ok": true
+    },
     {
      "jour": "2026-11-30",
      "match": "Independiente Medellín - Once Caldas",
@@ -595,6 +951,38 @@
      "p": 0.551,
      "reel": "1-0",
      "ok": false
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Espanol - Getafe",
+     "pari": "Pas les deux équipes qui marquent",
+     "p": 0.541,
+     "reel": "0-0",
+     "ok": true
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Besiktas - Galatasaray",
+     "pari": "X2 (nul ou extérieur)",
+     "p": 0.526,
+     "reel": "1-1",
+     "ok": true
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Benfica - Famalicao",
+     "pari": "Pas les deux équipes qui marquent",
+     "p": 0.507,
+     "reel": "4-0",
+     "ok": true
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Casa Pia - Sp Braga",
+     "pari": "Moins de 2.5 buts",
+     "p": 0.501,
+     "reel": "1-1",
+     "ok": true
     },
     {
      "jour": "2026-11-29",
@@ -617,8 +1005,8 @@
      "match": "Atlas - Toluca",
      "pari": "1X (domicile ou nul)",
      "p": 0.605,
-     "reel": "",
-     "ok": null
+     "reel": "2-2",
+     "ok": true
     },
     {
      "jour": "2026-11-29",
@@ -859,57 +1247,9 @@
      "p": 0.593,
      "reel": "0-1",
      "ok": false
-    },
-    {
-     "jour": "2026-11-28",
-     "match": "Nice - Troyes",
-     "pari": "Victoire domicile",
-     "p": 0.582,
-     "reel": "4-1",
-     "ok": true
-    },
-    {
-     "jour": "2026-11-27",
-     "match": "Levante - Santander",
-     "pari": "Plus de 1.5 buts",
-     "p": 0.877,
-     "reel": "1-3",
-     "ok": true
-    },
-    {
-     "jour": "2026-11-27",
-     "match": "Groningen - Willem II",
-     "pari": "Plus de 1.5 buts",
-     "p": 0.834,
-     "reel": "1-1",
-     "ok": true
-    },
-    {
-     "jour": "2026-11-27",
-     "match": "Club Leon - Cruz Azul",
-     "pari": "Plus de 1.5 buts",
-     "p": 0.833,
-     "reel": "0-4",
-     "ok": true
-    },
-    {
-     "jour": "2026-11-27",
-     "match": "Werder Bremen - M'gladbach",
-     "pari": "1X (domicile ou nul)",
-     "p": 0.827,
-     "reel": "3-3",
-     "ok": true
-    },
-    {
-     "jour": "2026-11-27",
-     "match": "Oud-Heverlee Leuven - Kortrijk",
-     "pari": "Plus de 1.5 buts",
-     "p": 0.815,
-     "reel": "2-2",
-     "ok": true
     }
    ],
-   "en_attente": 14
+   "en_attente": 22
   },
   "cote2": {
    "n": 17,
@@ -1079,7 +1419,7 @@
    "en_attente": 3
   },
   "score": {
-   "n": 117,
+   "n": 121,
    "gagnes": 14,
    "recent": [
     {
@@ -1089,6 +1429,38 @@
      "p": 0.136,
      "reel": "1-0",
      "ok": true
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Espanol - Getafe",
+     "pari": "1-0",
+     "p": 0.129,
+     "reel": "0-0",
+     "ok": false
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Boca Juniors - Gimnasia L.P.",
+     "pari": "1-0",
+     "p": 0.126,
+     "reel": "",
+     "ok": null
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Casa Pia - Sp Braga",
+     "pari": "0-1",
+     "p": 0.118,
+     "reel": "1-1",
+     "ok": false
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Benfica - Famalicao",
+     "pari": "2-0",
+     "p": 0.105,
+     "reel": "4-0",
+     "ok": false
     },
     {
      "jour": "2026-11-29",
@@ -1111,8 +1483,8 @@
      "match": "Instituto - River Plate",
      "pari": "1-1",
      "p": 0.128,
-     "reel": "",
-     "ok": null
+     "reel": "0-1",
+     "ok": false
     },
     {
      "jour": "2026-11-29",
@@ -1369,46 +1741,54 @@
      "p": 0.135,
      "reel": "1-2",
      "ok": false
-    },
-    {
-     "jour": "2026-11-21",
-     "match": "EC Bahia - Coritiba FBC",
-     "pari": "1-0",
-     "p": 0.132,
-     "reel": "0-1",
-     "ok": false
-    },
-    {
-     "jour": "2026-11-21",
-     "match": "Atlético Bucaramanga - América de Cali",
-     "pari": "1-1",
-     "p": 0.131,
-     "reel": "2-2",
-     "ok": false
-    },
-    {
-     "jour": "2026-11-21",
-     "match": "Deportivo Cali - Millonarios",
-     "pari": "1-1",
-     "p": 0.131,
-     "reel": "0-0",
-     "ok": false
-    },
-    {
-     "jour": "2026-11-20",
-     "match": "Independiente Medellín - Independiente Santa Fe",
-     "pari": "1-1",
-     "p": 0.132,
-     "reel": "1-0",
-     "ok": false
     }
    ],
-   "en_attente": 13
+   "en_attente": 14
   },
   "cartons": {
-   "n": 103,
-   "gagnes": 83,
+   "n": 108,
+   "gagnes": 86,
    "recent": [
+    {
+     "jour": "2026-11-30",
+     "match": "Benfica - Famalicao",
+     "pari": "Moins de 4.5 cartons",
+     "p": 0.572,
+     "reel": "2 cartons",
+     "ok": true
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Espanol - Getafe",
+     "pari": "Plus de 4.5 cartons",
+     "p": 0.567,
+     "reel": "5 cartons",
+     "ok": true
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Casa Pia - Sp Braga",
+     "pari": "Moins de 4.5 cartons",
+     "p": 0.564,
+     "reel": "7 cartons",
+     "ok": false
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Goztep - Trabzonspor",
+     "pari": "Moins de 4.5 cartons",
+     "p": 0.56,
+     "reel": "3 cartons",
+     "ok": true
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Besiktas - Galatasaray",
+     "pari": "Moins de 4.5 cartons",
+     "p": 0.552,
+     "reel": "5 cartons",
+     "ok": false
+    },
     {
      "jour": "2026-11-29",
      "match": "St Truiden - Genk",
@@ -1688,54 +2068,62 @@
      "p": 0.824,
      "reel": "5 cartons",
      "ok": true
-    },
-    {
-     "jour": "2026-11-22",
-     "match": "Bologna - Udinese",
-     "pari": "Moins de 5.5 cartons",
-     "p": 0.816,
-     "reel": "3 cartons",
-     "ok": true
-    },
-    {
-     "jour": "2026-11-22",
-     "match": "Barcelona - Villarreal",
-     "pari": "Moins de 5.5 cartons",
-     "p": 0.813,
-     "reel": "10 cartons",
-     "ok": false
-    },
-    {
-     "jour": "2026-11-22",
-     "match": "Werder Bremen - Hamburg",
-     "pari": "Moins de 5.5 cartons",
-     "p": 0.798,
-     "reel": "6 cartons",
-     "ok": false
-    },
-    {
-     "jour": "2026-11-22",
-     "match": "Osasuna - Malaga",
-     "pari": "Plus de 2.5 cartons",
-     "p": 0.791,
-     "reel": "5 cartons",
-     "ok": true
-    },
-    {
-     "jour": "2026-11-22",
-     "match": "Go Ahead Eagles - For Sittard",
-     "pari": "Moins de 4.5 cartons",
-     "p": 0.74,
-     "reel": "4 cartons",
-     "ok": true
     }
    ],
-   "en_attente": 5
+   "en_attente": 10
   },
   "corners": {
-   "n": 85,
-   "gagnes": 64,
+   "n": 91,
+   "gagnes": 65,
    "recent": [
+    {
+     "jour": "2026-11-30",
+     "match": "Benfica - Famalicao",
+     "pari": "Plus de 9.5 corners",
+     "p": 0.553,
+     "reel": "12 corners",
+     "ok": true
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Lecce - Atalanta",
+     "pari": "Moins de 10.5 corners",
+     "p": 0.55,
+     "reel": "12 corners",
+     "ok": false
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Besiktas - Galatasaray",
+     "pari": "Plus de 9.5 corners",
+     "p": 0.545,
+     "reel": "4 corners",
+     "ok": false
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Goztep - Trabzonspor",
+     "pari": "Moins de 9.5 corners",
+     "p": 0.543,
+     "reel": "15 corners",
+     "ok": false
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Casa Pia - Sp Braga",
+     "pari": "Moins de 9.5 corners",
+     "p": 0.54,
+     "reel": "14 corners",
+     "ok": false
+    },
+    {
+     "jour": "2026-11-30",
+     "match": "Espanol - Getafe",
+     "pari": "Plus de 9.5 corners",
+     "p": 0.501,
+     "reel": "7 corners",
+     "ok": false
+    },
     {
      "jour": "2026-11-29",
      "match": "Lyon - Monaco",
@@ -2007,61 +2395,13 @@
      "p": 0.72,
      "reel": "20 corners",
      "ok": false
-    },
-    {
-     "jour": "2026-11-22",
-     "match": "Anderlecht - Oud-Heverlee Leuven",
-     "pari": "Plus de 8.5 corners",
-     "p": 0.72,
-     "reel": "10 corners",
-     "ok": true
-    },
-    {
-     "jour": "2026-11-21",
-     "match": "Nice - Paris SG",
-     "pari": "Moins de 11.5 corners",
-     "p": 0.764,
-     "reel": "6 corners",
-     "ok": true
-    },
-    {
-     "jour": "2026-11-21",
-     "match": "Lille - Lyon",
-     "pari": "Moins de 11.5 corners",
-     "p": 0.761,
-     "reel": "14 corners",
-     "ok": false
-    },
-    {
-     "jour": "2026-11-21",
-     "match": "Real Madrid - Celta",
-     "pari": "Moins de 11.5 corners",
-     "p": 0.758,
-     "reel": "11 corners",
-     "ok": true
-    },
-    {
-     "jour": "2026-11-21",
-     "match": "Strasbourg - Brest",
-     "pari": "Moins de 11.5 corners",
-     "p": 0.751,
-     "reel": "9 corners",
-     "ok": true
-    },
-    {
-     "jour": "2026-11-21",
-     "match": "Lens - Toulouse",
-     "pari": "Moins de 11.5 corners",
-     "p": 0.739,
-     "reel": "14 corners",
-     "ok": false
     }
    ],
-   "en_attente": 7
+   "en_attente": 11
   }
  },
  "stats_all": {
-  "paris": 11922,
+  "paris": 11939,
   "taux": 53.0
  },
  "ticket_stat": {
