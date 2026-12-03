@@ -648,7 +648,7 @@ cle,genere,jour,ligue,match,home,away,pari,k,p,resultat,type,extra,reel
 2026-11-30|Benfica|Famalicao|score,2026-11-30 20:57,2026-11-30,Liga Portugal,Benfica - Famalicao,Benfica,Famalicao,2-0,-1,0.105,0.0,score,,4-0
 2026-11-30|Casa Pia|Sp Braga|Moins de 9.5 corners,2026-11-30 20:57,2026-11-30,Liga Portugal,Casa Pia - Sp Braga,Casa Pia,Sp Braga,Moins de 9.5 corners,-1,0.54,0.0,corners,,14 corners
 2026-11-30|Espanol|Getafe|Plus de 9.5 corners,2026-11-30 20:57,2026-11-30,La Liga,Espanol - Getafe,Espanol,Getafe,Plus de 9.5 corners,-1,0.501,0.0,corners,,7 corners
-2026-12-03|CR Flamengo|Chapecoense AF|Les deux équipes marquent,2026-12-02 04:58,2026-12-03,Brasileirão,CR Flamengo - Chapecoense AF,CR Flamengo,Chapecoense AF,Les deux équipes marquent,4,0.643,,jour,,
+2026-12-03|CR Flamengo|Chapecoense AF|Les deux équipes marquent,2026-12-02 04:58,2026-12-03,Brasileirão,CR Flamengo - Chapecoense AF,CR Flamengo,Chapecoense AF,Les deux équipes marquent,4,0.643,0.0,jour,,0-0
 2026-12-02|Barcelona|Ath Madrid|Les deux équipes marquent,2026-12-02 04:58,2026-12-02,La Liga,Barcelona - Ath Madrid,Barcelona,Ath Madrid,Les deux équipes marquent,4,0.642,,jour,,
 2026-12-02|Sociedad|Real Madrid|Les deux équipes marquent,2026-12-02 04:58,2026-12-02,La Liga,Sociedad - Real Madrid,Sociedad,Real Madrid,Les deux équipes marquent,4,0.623,,jour,,
 2026-12-02|Newcastle|Man United|X2 (nul ou extérieur),2026-12-02 04:58,2026-12-02,Premier League,Newcastle - Man United,Newcastle,Man United,X2 (nul ou extérieur),3,0.612,,jour,,
@@ -656,18 +656,18 @@ cle,genere,jour,ligue,match,home,away,pari,k,p,resultat,type,extra,reel
 2026-12-02|Chelsea|Crystal Palace|Les deux équipes marquent,2026-12-02 04:58,2026-12-02,Premier League,Chelsea - Crystal Palace,Chelsea,Crystal Palace,Les deux équipes marquent,4,0.592,,jour,,
 2026-12-02|Bournemouth|Brighton|Plus de 2.5 buts,2026-12-02 04:58,2026-12-02,Premier League,Bournemouth - Brighton,Bournemouth,Brighton,Plus de 2.5 buts,7,0.57,,jour,,
 2026-12-03|Tottenham|Fulham|Plus de 2.5 buts,2026-12-02 04:58,2026-12-03,Premier League,Tottenham - Fulham,Tottenham,Fulham,Plus de 2.5 buts,7,0.566,,jour,,
-2026-12-03|CR Vasco da Gama|EC Vitória|Les deux équipes marquent,2026-12-02 04:58,2026-12-03,Brasileirão,CR Vasco da Gama - EC Vitória,CR Vasco da Gama,EC Vitória,Les deux équipes marquent,4,0.565,,jour,,
-2026-12-03|Cruzeiro EC|SC Internacional|Les deux équipes marquent,2026-12-02 04:58,2026-12-03,Brasileirão,Cruzeiro EC - SC Internacional,Cruzeiro EC,SC Internacional,Les deux équipes marquent,4,0.55,,jour,,
-2026-12-03|Grêmio FBPA|Mirassol FC|Pas les deux équipes qui marquent,2026-12-02 04:58,2026-12-03,Brasileirão,Grêmio FBPA - Mirassol FC,Grêmio FBPA,Mirassol FC,Pas les deux équipes qui marquent,5,0.548,,jour,,
-2026-12-03|SE Palmeiras|Coritiba FBC|Pas les deux équipes qui marquent,2026-12-02 04:58,2026-12-03,Brasileirão,SE Palmeiras - Coritiba FBC,SE Palmeiras,Coritiba FBC,Pas les deux équipes qui marquent,5,0.542,,jour,,
-2026-12-03|Santos FC|Botafogo FR|Les deux équipes marquent,2026-12-02 04:58,2026-12-03,Brasileirão,Santos FC - Botafogo FR,Santos FC,Botafogo FR,Les deux équipes marquent,4,0.539,,jour,,
-2026-12-03|Once Caldas|Independiente Medellín|Pas les deux équipes qui marquent,2026-12-02 04:58,2026-12-03,Liga Colombia,Once Caldas - Independiente Medellín,Once Caldas,Independiente Medellín,Pas les deux équipes qui marquent,5,0.537,,jour,,
+2026-12-03|CR Vasco da Gama|EC Vitória|Les deux équipes marquent,2026-12-02 04:58,2026-12-03,Brasileirão,CR Vasco da Gama - EC Vitória,CR Vasco da Gama,EC Vitória,Les deux équipes marquent,4,0.565,0.0,jour,,3-0
+2026-12-03|Cruzeiro EC|SC Internacional|Les deux équipes marquent,2026-12-02 04:58,2026-12-03,Brasileirão,Cruzeiro EC - SC Internacional,Cruzeiro EC,SC Internacional,Les deux équipes marquent,4,0.55,1.0,jour,,3-2
+2026-12-03|Grêmio FBPA|Mirassol FC|Pas les deux équipes qui marquent,2026-12-02 04:58,2026-12-03,Brasileirão,Grêmio FBPA - Mirassol FC,Grêmio FBPA,Mirassol FC,Pas les deux équipes qui marquent,5,0.548,1.0,jour,,1-0
+2026-12-03|SE Palmeiras|Coritiba FBC|Pas les deux équipes qui marquent,2026-12-02 04:58,2026-12-03,Brasileirão,SE Palmeiras - Coritiba FBC,SE Palmeiras,Coritiba FBC,Pas les deux équipes qui marquent,5,0.542,0.0,jour,,1-1
+2026-12-03|Santos FC|Botafogo FR|Les deux équipes marquent,2026-12-02 04:58,2026-12-03,Brasileirão,Santos FC - Botafogo FR,Santos FC,Botafogo FR,Les deux équipes marquent,4,0.539,0.0,jour,,4-0
+2026-12-03|Once Caldas|Independiente Medellín|Pas les deux équipes qui marquent,2026-12-02 04:58,2026-12-03,Liga Colombia,Once Caldas - Independiente Medellín,Once Caldas,Independiente Medellín,Pas les deux équipes qui marquent,5,0.537,0.0,jour,,2-1
 2026-12-02|Aston Villa|Everton|X2 (nul ou extérieur),2026-12-02 04:58,2026-12-02,Premier League,Aston Villa - Everton,Aston Villa,Everton,X2 (nul ou extérieur),3,0.536,,jour,,
-2026-12-03|Once Caldas|Independiente Medellín|score,2026-12-02 04:58,2026-12-03,Liga Colombia,Once Caldas - Independiente Medellín,Once Caldas,Independiente Medellín,1-1,-1,0.133,,score,,
-2026-12-03|Grêmio FBPA|Mirassol FC|score,2026-12-02 04:58,2026-12-03,Brasileirão,Grêmio FBPA - Mirassol FC,Grêmio FBPA,Mirassol FC,1-1,-1,0.131,,score,,
-2026-12-03|SE Palmeiras|Coritiba FBC|score,2026-12-02 04:58,2026-12-03,Brasileirão,SE Palmeiras - Coritiba FBC,SE Palmeiras,Coritiba FBC,2-0,-1,0.131,,score,,
-2026-12-03|EC Bahia|CA Mineiro|score,2026-12-02 04:58,2026-12-03,Brasileirão,EC Bahia - CA Mineiro,EC Bahia,CA Mineiro,1-0,-1,0.129,,score,,
-2026-12-03|RB Bragantino|Fluminense FC|score,2026-12-02 04:58,2026-12-03,Brasileirão,RB Bragantino - Fluminense FC,RB Bragantino,Fluminense FC,1-1,-1,0.128,,score,,
+2026-12-03|Once Caldas|Independiente Medellín|score,2026-12-02 04:58,2026-12-03,Liga Colombia,Once Caldas - Independiente Medellín,Once Caldas,Independiente Medellín,1-1,-1,0.133,0.0,score,,2-1
+2026-12-03|Grêmio FBPA|Mirassol FC|score,2026-12-02 04:58,2026-12-03,Brasileirão,Grêmio FBPA - Mirassol FC,Grêmio FBPA,Mirassol FC,1-1,-1,0.131,0.0,score,,1-0
+2026-12-03|SE Palmeiras|Coritiba FBC|score,2026-12-02 04:58,2026-12-03,Brasileirão,SE Palmeiras - Coritiba FBC,SE Palmeiras,Coritiba FBC,2-0,-1,0.131,0.0,score,,1-1
+2026-12-03|EC Bahia|CA Mineiro|score,2026-12-02 04:58,2026-12-03,Brasileirão,EC Bahia - CA Mineiro,EC Bahia,CA Mineiro,1-0,-1,0.129,0.0,score,,2-1
+2026-12-03|RB Bragantino|Fluminense FC|score,2026-12-02 04:58,2026-12-03,Brasileirão,RB Bragantino - Fluminense FC,RB Bragantino,Fluminense FC,1-1,-1,0.128,0.0,score,,2-1
 2026-12-02|Sociedad|Real Madrid|Moins de 4.5 cartons,2026-12-02 04:58,2026-12-02,La Liga,Sociedad - Real Madrid,Sociedad,Real Madrid,Moins de 4.5 cartons,-1,0.583,,cartons,,
 2026-12-02|Hull|Nott'm Forest|Moins de 4.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Hull - Nott'm Forest,Hull,Nott'm Forest,Moins de 4.5 cartons,-1,0.574,,cartons,,
 2026-12-02|Liverpool|Sunderland|Moins de 4.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Liverpool - Sunderland,Liverpool,Sunderland,Moins de 4.5 cartons,-1,0.574,,cartons,,
@@ -688,3 +688,7 @@ cle,genere,jour,ligue,match,home,away,pari,k,p,resultat,type,extra,reel
 2026-12-02|Hull|Nott'm Forest|Moins de 9.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Hull - Nott'm Forest,Hull,Nott'm Forest,Moins de 9.5 corners,-1,0.514,,corners,,
 2026-12-03|Tottenham|Fulham|Plus de 9.5 corners,2026-12-02 04:58,2026-12-03,Premier League,Tottenham - Fulham,Tottenham,Fulham,Plus de 9.5 corners,-1,0.512,,corners,,
 2026-12-02|Man City|Leeds|Moins de 9.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Man City - Leeds,Man City,Leeds,Moins de 9.5 corners,-1,0.501,,corners,,
+2026-12-04|Monterrey|Guadalajara Chivas|Les deux équipes marquent,2026-12-03 09:42,2026-12-04,Liga MX,Monterrey - Guadalajara Chivas,Monterrey,Guadalajara Chivas,Les deux équipes marquent,4,0.537,,jour,,
+2026-12-04|Monterrey|Guadalajara Chivas|score,2026-12-03 09:42,2026-12-04,Liga MX,Monterrey - Guadalajara Chivas,Monterrey,Guadalajara Chivas,1-1,-1,0.132,,score,,
+2026-12-03|Tottenham|Fulham|score,2026-12-03 09:42,2026-12-03,Premier League,Tottenham - Fulham,Tottenham,Fulham,1-1,-1,0.116,,score,,
+2026-12-03|Tottenham|Fulham|Moins de 4.5 cartons,2026-12-03 09:42,2026-12-03,Premier League,Tottenham - Fulham,Tottenham,Fulham,Moins de 4.5 cartons,-1,0.501,,cartons,,
