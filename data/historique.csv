@@ -649,46 +649,87 @@ cle,genere,jour,ligue,match,home,away,pari,k,p,resultat,type,extra,reel
 2026-11-30|Casa Pia|Sp Braga|Moins de 9.5 corners,2026-11-30 20:57,2026-11-30,Liga Portugal,Casa Pia - Sp Braga,Casa Pia,Sp Braga,Moins de 9.5 corners,-1,0.54,0.0,corners,,14 corners
 2026-11-30|Espanol|Getafe|Plus de 9.5 corners,2026-11-30 20:57,2026-11-30,La Liga,Espanol - Getafe,Espanol,Getafe,Plus de 9.5 corners,-1,0.501,0.0,corners,,7 corners
 2026-12-03|CR Flamengo|Chapecoense AF|Les deux équipes marquent,2026-12-02 04:58,2026-12-03,Brasileirão,CR Flamengo - Chapecoense AF,CR Flamengo,Chapecoense AF,Les deux équipes marquent,4,0.643,0.0,jour,,0-0
-2026-12-02|Barcelona|Ath Madrid|Les deux équipes marquent,2026-12-02 04:58,2026-12-02,La Liga,Barcelona - Ath Madrid,Barcelona,Ath Madrid,Les deux équipes marquent,4,0.642,,jour,,
-2026-12-02|Sociedad|Real Madrid|Les deux équipes marquent,2026-12-02 04:58,2026-12-02,La Liga,Sociedad - Real Madrid,Sociedad,Real Madrid,Les deux équipes marquent,4,0.623,,jour,,
-2026-12-02|Newcastle|Man United|X2 (nul ou extérieur),2026-12-02 04:58,2026-12-02,Premier League,Newcastle - Man United,Newcastle,Man United,X2 (nul ou extérieur),3,0.612,,jour,,
-2026-12-02|Man City|Leeds|Les deux équipes marquent,2026-12-02 04:58,2026-12-02,Premier League,Man City - Leeds,Man City,Leeds,Les deux équipes marquent,4,0.603,,jour,,
-2026-12-02|Chelsea|Crystal Palace|Les deux équipes marquent,2026-12-02 04:58,2026-12-02,Premier League,Chelsea - Crystal Palace,Chelsea,Crystal Palace,Les deux équipes marquent,4,0.592,,jour,,
-2026-12-02|Bournemouth|Brighton|Plus de 2.5 buts,2026-12-02 04:58,2026-12-02,Premier League,Bournemouth - Brighton,Bournemouth,Brighton,Plus de 2.5 buts,7,0.57,,jour,,
-2026-12-03|Tottenham|Fulham|Plus de 2.5 buts,2026-12-02 04:58,2026-12-03,Premier League,Tottenham - Fulham,Tottenham,Fulham,Plus de 2.5 buts,7,0.566,,jour,,
+2026-12-02|Barcelona|Ath Madrid|Les deux équipes marquent,2026-12-02 04:58,2026-12-02,La Liga,Barcelona - Ath Madrid,Barcelona,Ath Madrid,Les deux équipes marquent,4,0.642,1.0,jour,,2-1
+2026-12-02|Sociedad|Real Madrid|Les deux équipes marquent,2026-12-02 04:58,2026-12-02,La Liga,Sociedad - Real Madrid,Sociedad,Real Madrid,Les deux équipes marquent,4,0.623,0.0,jour,,0-4
+2026-12-02|Newcastle|Man United|X2 (nul ou extérieur),2026-12-02 04:58,2026-12-02,Premier League,Newcastle - Man United,Newcastle,Man United,X2 (nul ou extérieur),3,0.612,0.0,jour,,2-1
+2026-12-02|Man City|Leeds|Les deux équipes marquent,2026-12-02 04:58,2026-12-02,Premier League,Man City - Leeds,Man City,Leeds,Les deux équipes marquent,4,0.603,0.0,jour,,2-0
+2026-12-02|Chelsea|Crystal Palace|Les deux équipes marquent,2026-12-02 04:58,2026-12-02,Premier League,Chelsea - Crystal Palace,Chelsea,Crystal Palace,Les deux équipes marquent,4,0.592,1.0,jour,,2-1
+2026-12-02|Bournemouth|Brighton|Plus de 2.5 buts,2026-12-02 04:58,2026-12-02,Premier League,Bournemouth - Brighton,Bournemouth,Brighton,Plus de 2.5 buts,7,0.57,0.0,jour,,0-0
+2026-12-03|Tottenham|Fulham|Plus de 2.5 buts,2026-12-02 04:58,2026-12-03,Premier League,Tottenham - Fulham,Tottenham,Fulham,Plus de 2.5 buts,7,0.566,0.0,jour,,1-1
 2026-12-03|CR Vasco da Gama|EC Vitória|Les deux équipes marquent,2026-12-02 04:58,2026-12-03,Brasileirão,CR Vasco da Gama - EC Vitória,CR Vasco da Gama,EC Vitória,Les deux équipes marquent,4,0.565,0.0,jour,,3-0
 2026-12-03|Cruzeiro EC|SC Internacional|Les deux équipes marquent,2026-12-02 04:58,2026-12-03,Brasileirão,Cruzeiro EC - SC Internacional,Cruzeiro EC,SC Internacional,Les deux équipes marquent,4,0.55,1.0,jour,,3-2
 2026-12-03|Grêmio FBPA|Mirassol FC|Pas les deux équipes qui marquent,2026-12-02 04:58,2026-12-03,Brasileirão,Grêmio FBPA - Mirassol FC,Grêmio FBPA,Mirassol FC,Pas les deux équipes qui marquent,5,0.548,1.0,jour,,1-0
 2026-12-03|SE Palmeiras|Coritiba FBC|Pas les deux équipes qui marquent,2026-12-02 04:58,2026-12-03,Brasileirão,SE Palmeiras - Coritiba FBC,SE Palmeiras,Coritiba FBC,Pas les deux équipes qui marquent,5,0.542,0.0,jour,,1-1
 2026-12-03|Santos FC|Botafogo FR|Les deux équipes marquent,2026-12-02 04:58,2026-12-03,Brasileirão,Santos FC - Botafogo FR,Santos FC,Botafogo FR,Les deux équipes marquent,4,0.539,0.0,jour,,4-0
 2026-12-03|Once Caldas|Independiente Medellín|Pas les deux équipes qui marquent,2026-12-02 04:58,2026-12-03,Liga Colombia,Once Caldas - Independiente Medellín,Once Caldas,Independiente Medellín,Pas les deux équipes qui marquent,5,0.537,0.0,jour,,2-1
-2026-12-02|Aston Villa|Everton|X2 (nul ou extérieur),2026-12-02 04:58,2026-12-02,Premier League,Aston Villa - Everton,Aston Villa,Everton,X2 (nul ou extérieur),3,0.536,,jour,,
+2026-12-02|Aston Villa|Everton|X2 (nul ou extérieur),2026-12-02 04:58,2026-12-02,Premier League,Aston Villa - Everton,Aston Villa,Everton,X2 (nul ou extérieur),3,0.536,0.0,jour,,2-1
 2026-12-03|Once Caldas|Independiente Medellín|score,2026-12-02 04:58,2026-12-03,Liga Colombia,Once Caldas - Independiente Medellín,Once Caldas,Independiente Medellín,1-1,-1,0.133,0.0,score,,2-1
 2026-12-03|Grêmio FBPA|Mirassol FC|score,2026-12-02 04:58,2026-12-03,Brasileirão,Grêmio FBPA - Mirassol FC,Grêmio FBPA,Mirassol FC,1-1,-1,0.131,0.0,score,,1-0
 2026-12-03|SE Palmeiras|Coritiba FBC|score,2026-12-02 04:58,2026-12-03,Brasileirão,SE Palmeiras - Coritiba FBC,SE Palmeiras,Coritiba FBC,2-0,-1,0.131,0.0,score,,1-1
 2026-12-03|EC Bahia|CA Mineiro|score,2026-12-02 04:58,2026-12-03,Brasileirão,EC Bahia - CA Mineiro,EC Bahia,CA Mineiro,1-0,-1,0.129,0.0,score,,2-1
 2026-12-03|RB Bragantino|Fluminense FC|score,2026-12-02 04:58,2026-12-03,Brasileirão,RB Bragantino - Fluminense FC,RB Bragantino,Fluminense FC,1-1,-1,0.128,0.0,score,,2-1
-2026-12-02|Sociedad|Real Madrid|Moins de 4.5 cartons,2026-12-02 04:58,2026-12-02,La Liga,Sociedad - Real Madrid,Sociedad,Real Madrid,Moins de 4.5 cartons,-1,0.583,,cartons,,
-2026-12-02|Hull|Nott'm Forest|Moins de 4.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Hull - Nott'm Forest,Hull,Nott'm Forest,Moins de 4.5 cartons,-1,0.574,,cartons,,
-2026-12-02|Liverpool|Sunderland|Moins de 4.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Liverpool - Sunderland,Liverpool,Sunderland,Moins de 4.5 cartons,-1,0.574,,cartons,,
-2026-12-02|Bournemouth|Brighton|Moins de 5.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Bournemouth - Brighton,Bournemouth,Brighton,Moins de 5.5 cartons,-1,0.572,,cartons,,
-2026-12-02|Barcelona|Ath Madrid|Moins de 4.5 cartons,2026-12-02 04:58,2026-12-02,La Liga,Barcelona - Ath Madrid,Barcelona,Ath Madrid,Moins de 4.5 cartons,-1,0.568,,cartons,,
-2026-12-02|Brentford|Arsenal|Moins de 4.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Brentford - Arsenal,Brentford,Arsenal,Moins de 4.5 cartons,-1,0.563,,cartons,,
-2026-12-02|Newcastle|Man United|Moins de 5.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Newcastle - Man United,Newcastle,Man United,Moins de 5.5 cartons,-1,0.555,,cartons,,
-2026-12-02|Aston Villa|Everton|Plus de 3.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Aston Villa - Everton,Aston Villa,Everton,Plus de 3.5 cartons,-1,0.554,,cartons,,
-2026-12-02|Chelsea|Crystal Palace|Plus de 3.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Chelsea - Crystal Palace,Chelsea,Crystal Palace,Plus de 3.5 cartons,-1,0.534,,cartons,,
-2026-12-02|Man City|Leeds|Plus de 3.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Man City - Leeds,Man City,Leeds,Plus de 3.5 cartons,-1,0.524,,cartons,,
-2026-12-02|Sociedad|Real Madrid|Moins de 10.5 corners,2026-12-02 04:58,2026-12-02,La Liga,Sociedad - Real Madrid,Sociedad,Real Madrid,Moins de 10.5 corners,-1,0.558,,corners,,
-2026-12-02|Bournemouth|Brighton|Plus de 8.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Bournemouth - Brighton,Bournemouth,Brighton,Plus de 8.5 corners,-1,0.556,,corners,,
-2026-12-02|Aston Villa|Everton|Plus de 9.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Aston Villa - Everton,Aston Villa,Everton,Plus de 9.5 corners,-1,0.536,,corners,,
-2026-12-02|Chelsea|Crystal Palace|Moins de 10.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Chelsea - Crystal Palace,Chelsea,Crystal Palace,Moins de 10.5 corners,-1,0.527,,corners,,
-2026-12-02|Liverpool|Sunderland|Plus de 9.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Liverpool - Sunderland,Liverpool,Sunderland,Plus de 9.5 corners,-1,0.524,,corners,,
-2026-12-02|Barcelona|Ath Madrid|Moins de 9.5 corners,2026-12-02 04:58,2026-12-02,La Liga,Barcelona - Ath Madrid,Barcelona,Ath Madrid,Moins de 9.5 corners,-1,0.519,,corners,,
-2026-12-02|Newcastle|Man United|Plus de 9.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Newcastle - Man United,Newcastle,Man United,Plus de 9.5 corners,-1,0.517,,corners,,
-2026-12-02|Hull|Nott'm Forest|Moins de 9.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Hull - Nott'm Forest,Hull,Nott'm Forest,Moins de 9.5 corners,-1,0.514,,corners,,
-2026-12-03|Tottenham|Fulham|Plus de 9.5 corners,2026-12-02 04:58,2026-12-03,Premier League,Tottenham - Fulham,Tottenham,Fulham,Plus de 9.5 corners,-1,0.512,,corners,,
-2026-12-02|Man City|Leeds|Moins de 9.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Man City - Leeds,Man City,Leeds,Moins de 9.5 corners,-1,0.501,,corners,,
-2026-12-04|Monterrey|Guadalajara Chivas|Les deux équipes marquent,2026-12-03 09:42,2026-12-04,Liga MX,Monterrey - Guadalajara Chivas,Monterrey,Guadalajara Chivas,Les deux équipes marquent,4,0.537,,jour,,
-2026-12-04|Monterrey|Guadalajara Chivas|score,2026-12-03 09:42,2026-12-04,Liga MX,Monterrey - Guadalajara Chivas,Monterrey,Guadalajara Chivas,1-1,-1,0.132,,score,,
-2026-12-03|Tottenham|Fulham|score,2026-12-03 09:42,2026-12-03,Premier League,Tottenham - Fulham,Tottenham,Fulham,1-1,-1,0.116,,score,,
-2026-12-03|Tottenham|Fulham|Moins de 4.5 cartons,2026-12-03 09:42,2026-12-03,Premier League,Tottenham - Fulham,Tottenham,Fulham,Moins de 4.5 cartons,-1,0.501,,cartons,,
+2026-12-02|Sociedad|Real Madrid|Moins de 4.5 cartons,2026-12-02 04:58,2026-12-02,La Liga,Sociedad - Real Madrid,Sociedad,Real Madrid,Moins de 4.5 cartons,-1,0.583,1.0,cartons,,4 cartons
+2026-12-02|Hull|Nott'm Forest|Moins de 4.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Hull - Nott'm Forest,Hull,Nott'm Forest,Moins de 4.5 cartons,-1,0.574,1.0,cartons,,4 cartons
+2026-12-02|Liverpool|Sunderland|Moins de 4.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Liverpool - Sunderland,Liverpool,Sunderland,Moins de 4.5 cartons,-1,0.574,1.0,cartons,,2 cartons
+2026-12-02|Bournemouth|Brighton|Moins de 5.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Bournemouth - Brighton,Bournemouth,Brighton,Moins de 5.5 cartons,-1,0.572,1.0,cartons,,3 cartons
+2026-12-02|Barcelona|Ath Madrid|Moins de 4.5 cartons,2026-12-02 04:58,2026-12-02,La Liga,Barcelona - Ath Madrid,Barcelona,Ath Madrid,Moins de 4.5 cartons,-1,0.568,1.0,cartons,,4 cartons
+2026-12-02|Brentford|Arsenal|Moins de 4.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Brentford - Arsenal,Brentford,Arsenal,Moins de 4.5 cartons,-1,0.563,1.0,cartons,,3 cartons
+2026-12-02|Newcastle|Man United|Moins de 5.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Newcastle - Man United,Newcastle,Man United,Moins de 5.5 cartons,-1,0.555,0.0,cartons,,6 cartons
+2026-12-02|Aston Villa|Everton|Plus de 3.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Aston Villa - Everton,Aston Villa,Everton,Plus de 3.5 cartons,-1,0.554,1.0,cartons,,7 cartons
+2026-12-02|Chelsea|Crystal Palace|Plus de 3.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Chelsea - Crystal Palace,Chelsea,Crystal Palace,Plus de 3.5 cartons,-1,0.534,1.0,cartons,,5 cartons
+2026-12-02|Man City|Leeds|Plus de 3.5 cartons,2026-12-02 04:58,2026-12-02,Premier League,Man City - Leeds,Man City,Leeds,Plus de 3.5 cartons,-1,0.524,0.0,cartons,,0 cartons
+2026-12-02|Sociedad|Real Madrid|Moins de 10.5 corners,2026-12-02 04:58,2026-12-02,La Liga,Sociedad - Real Madrid,Sociedad,Real Madrid,Moins de 10.5 corners,-1,0.558,0.0,corners,,16 corners
+2026-12-02|Bournemouth|Brighton|Plus de 8.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Bournemouth - Brighton,Bournemouth,Brighton,Plus de 8.5 corners,-1,0.556,0.0,corners,,8 corners
+2026-12-02|Aston Villa|Everton|Plus de 9.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Aston Villa - Everton,Aston Villa,Everton,Plus de 9.5 corners,-1,0.536,1.0,corners,,15 corners
+2026-12-02|Chelsea|Crystal Palace|Moins de 10.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Chelsea - Crystal Palace,Chelsea,Crystal Palace,Moins de 10.5 corners,-1,0.527,0.0,corners,,13 corners
+2026-12-02|Liverpool|Sunderland|Plus de 9.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Liverpool - Sunderland,Liverpool,Sunderland,Plus de 9.5 corners,-1,0.524,1.0,corners,,12 corners
+2026-12-02|Barcelona|Ath Madrid|Moins de 9.5 corners,2026-12-02 04:58,2026-12-02,La Liga,Barcelona - Ath Madrid,Barcelona,Ath Madrid,Moins de 9.5 corners,-1,0.519,0.0,corners,,12 corners
+2026-12-02|Newcastle|Man United|Plus de 9.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Newcastle - Man United,Newcastle,Man United,Plus de 9.5 corners,-1,0.517,0.0,corners,,7 corners
+2026-12-02|Hull|Nott'm Forest|Moins de 9.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Hull - Nott'm Forest,Hull,Nott'm Forest,Moins de 9.5 corners,-1,0.514,0.0,corners,,10 corners
+2026-12-03|Tottenham|Fulham|Plus de 9.5 corners,2026-12-02 04:58,2026-12-03,Premier League,Tottenham - Fulham,Tottenham,Fulham,Plus de 9.5 corners,-1,0.512,0.0,corners,,6 corners
+2026-12-02|Man City|Leeds|Moins de 9.5 corners,2026-12-02 04:58,2026-12-02,Premier League,Man City - Leeds,Man City,Leeds,Moins de 9.5 corners,-1,0.501,0.0,corners,,10 corners
+2026-12-04|Monterrey|Guadalajara Chivas|Les deux équipes marquent,2026-12-03 09:42,2026-12-04,Liga MX,Monterrey - Guadalajara Chivas,Monterrey,Guadalajara Chivas,Les deux équipes marquent,4,0.537,0.0,jour,,0-0
+2026-12-04|Monterrey|Guadalajara Chivas|score,2026-12-03 09:42,2026-12-04,Liga MX,Monterrey - Guadalajara Chivas,Monterrey,Guadalajara Chivas,1-1,-1,0.132,0.0,score,,0-0
+2026-12-03|Tottenham|Fulham|score,2026-12-03 09:42,2026-12-03,Premier League,Tottenham - Fulham,Tottenham,Fulham,1-1,-1,0.116,1.0,score,,1-1
+2026-12-03|Tottenham|Fulham|Moins de 4.5 cartons,2026-12-03 09:42,2026-12-03,Premier League,Tottenham - Fulham,Tottenham,Fulham,Moins de 4.5 cartons,-1,0.501,1.0,cartons,,3 cartons
+2026-12-05|Frosinone|Inter|Les deux équipes marquent,2026-12-04 16:40,2026-12-05,Serie A,Frosinone - Inter,Frosinone,Inter,Les deux équipes marquent,4,0.659,,jour,,
+2026-12-04|Galatasaray|Rizespor|Les deux équipes marquent,2026-12-04 16:40,2026-12-04,Süper Lig,Galatasaray - Rizespor,Galatasaray,Rizespor,Les deux équipes marquent,4,0.639,,jour,,
+2026-12-05|RB Leipzig|Mainz|Victoire domicile,2026-12-04 16:40,2026-12-05,Bundesliga,RB Leipzig - Mainz,RB Leipzig,Mainz,Victoire domicile,0,0.632,,jour,,
+2026-12-04|Bayern Munich|Paderborn|Les deux équipes marquent,2026-12-04 16:40,2026-12-04,Bundesliga,Bayern Munich - Paderborn,Bayern Munich,Paderborn,Les deux équipes marquent,4,0.61,,jour,,
+2026-12-05|Santander|La Coruna|X2 (nul ou extérieur),2026-12-04 16:40,2026-12-05,La Liga,Santander - La Coruna,Santander,La Coruna,X2 (nul ou extérieur),3,0.609,,jour,,
+2026-12-05|Aston Villa|Crystal Palace|Victoire domicile,2026-12-04 16:40,2026-12-05,Premier League,Aston Villa - Crystal Palace,Aston Villa,Crystal Palace,Victoire domicile,0,0.6,,jour,,
+2026-12-05|Leverkusen|M'gladbach|Les deux équipes marquent,2026-12-04 16:40,2026-12-05,Bundesliga,Leverkusen - M'gladbach,Leverkusen,M'gladbach,Les deux équipes marquent,4,0.598,,jour,,
+2026-12-05|Lens|Le Havre|Les deux équipes marquent,2026-12-04 16:40,2026-12-05,Ligue 1,Lens - Le Havre,Lens,Le Havre,Les deux équipes marquent,4,0.591,,jour,,
+2026-12-05|AZ Alkmaar|PSV Eindhoven|1X (domicile ou nul),2026-12-04 16:40,2026-12-05,Eredivisie,AZ Alkmaar - PSV Eindhoven,AZ Alkmaar,PSV Eindhoven,1X (domicile ou nul),2,0.586,,jour,,
+2026-12-05|Man United|Coventry|Les deux équipes marquent,2026-12-04 16:40,2026-12-05,Premier League,Man United - Coventry,Man United,Coventry,Les deux équipes marquent,4,0.577,,jour,,
+2026-12-05|Barcelona|Celta|Les deux équipes marquent,2026-12-04 16:40,2026-12-05,La Liga,Barcelona - Celta,Barcelona,Celta,Les deux équipes marquent,4,0.574,,jour,,
+2026-12-05|Vallecano|Levante|Plus de 2.5 buts,2026-12-04 16:40,2026-12-05,La Liga,Vallecano - Levante,Vallecano,Levante,Plus de 2.5 buts,7,0.573,,jour,,
+2026-12-04|Toulouse|Paris SG|Les deux équipes marquent,2026-12-04 16:40,2026-12-04,Ligue 1,Toulouse - Paris SG,Toulouse,Paris SG,Les deux équipes marquent,4,0.571,,jour,,
+2026-12-05|Villarreal|Sociedad|Victoire domicile,2026-12-04 16:40,2026-12-05,La Liga,Villarreal - Sociedad,Villarreal,Sociedad,Victoire domicile,0,0.569,,jour,,
+2026-12-05|For Sittard|Zwolle|X2 (nul ou extérieur),2026-12-04 16:40,2026-12-05,Eredivisie,For Sittard - Zwolle,For Sittard,Zwolle,X2 (nul ou extérieur),3,0.555,,jour,,
+2026-12-05|Nott'm Forest|Brighton|score,2026-12-04 16:40,2026-12-05,Premier League,Nott'm Forest - Brighton,Nott'm Forest,Brighton,1-1,-1,0.125,,score,,
+2026-12-04|Alaves|Espanol|score,2026-12-04 16:40,2026-12-04,La Liga,Alaves - Espanol,Alaves,Espanol,1-1,-1,0.124,,score,,
+2026-12-05|Sp Braga|Arouca|score,2026-12-04 16:40,2026-12-05,Liga Portugal,Sp Braga - Arouca,Sp Braga,Arouca,1-0,-1,0.124,,score,,
+2026-12-05|Union Berlin|Hamburg|score,2026-12-04 16:40,2026-12-05,Bundesliga,Union Berlin - Hamburg,Union Berlin,Hamburg,1-1,-1,0.123,,score,,
+2026-12-05|Strasbourg|Lorient|score,2026-12-04 16:40,2026-12-05,Ligue 1,Strasbourg - Lorient,Strasbourg,Lorient,1-1,-1,0.123,,score,,
+2026-12-05|Leverkusen|M'gladbach|Moins de 4.5 cartons,2026-12-04 16:40,2026-12-05,Bundesliga,Leverkusen - M'gladbach,Leverkusen,M'gladbach,Moins de 4.5 cartons,-1,0.583,,cartons,,
+2026-12-05|Frosinone|Inter|Moins de 3.5 cartons,2026-12-04 16:40,2026-12-05,Serie A,Frosinone - Inter,Frosinone,Inter,Moins de 3.5 cartons,-1,0.581,,cartons,,
+2026-12-05|Konyaspor|Gaziantep|Plus de 3.5 cartons,2026-12-04 16:40,2026-12-05,Süper Lig,Konyaspor - Gaziantep,Konyaspor,Gaziantep,Plus de 3.5 cartons,-1,0.58,,cartons,,
+2026-12-05|Santander|La Coruna|Plus de 3.5 cartons,2026-12-04 16:40,2026-12-05,La Liga,Santander - La Coruna,Santander,La Coruna,Plus de 3.5 cartons,-1,0.578,,cartons,,
+2026-12-05|Brentford|Man City|Moins de 4.5 cartons,2026-12-04 16:40,2026-12-05,Premier League,Brentford - Man City,Brentford,Man City,Moins de 4.5 cartons,-1,0.572,,cartons,,
+2026-12-04|Sp Lisbon|Maritimo|Plus de 3.5 cartons,2026-12-04 16:40,2026-12-04,Liga Portugal,Sp Lisbon - Maritimo,Sp Lisbon,Maritimo,Plus de 3.5 cartons,-1,0.571,,cartons,,
+2026-12-05|AZ Alkmaar|PSV Eindhoven|Plus de 3.5 cartons,2026-12-04 16:40,2026-12-05,Eredivisie,AZ Alkmaar - PSV Eindhoven,AZ Alkmaar,PSV Eindhoven,Plus de 3.5 cartons,-1,0.562,,cartons,,
+2026-12-05|Buyuksehyr|Fenerbahce|Plus de 3.5 cartons,2026-12-04 16:40,2026-12-05,Süper Lig,Buyuksehyr - Fenerbahce,Buyuksehyr,Fenerbahce,Plus de 3.5 cartons,-1,0.556,,cartons,,
+2026-12-05|Augsburg|FC Koln|Plus de 3.5 cartons,2026-12-04 16:40,2026-12-05,Bundesliga,Augsburg - FC Koln,Augsburg,FC Koln,Plus de 3.5 cartons,-1,0.556,,cartons,,
+2026-12-04|Telstar|Groningen|Moins de 3.5 cartons,2026-12-04 16:40,2026-12-04,Eredivisie,Telstar - Groningen,Telstar,Groningen,Moins de 3.5 cartons,-1,0.556,,cartons,,
+2026-12-05|Sp Braga|Arouca|Plus de 8.5 corners,2026-12-04 16:40,2026-12-05,Liga Portugal,Sp Braga - Arouca,Sp Braga,Arouca,Plus de 8.5 corners,-1,0.559,,corners,,
+2026-12-05|Santa Clara|Porto|Moins de 9.5 corners,2026-12-04 16:40,2026-12-05,Liga Portugal,Santa Clara - Porto,Santa Clara,Porto,Moins de 9.5 corners,-1,0.558,,corners,,
+2026-12-05|Paris FC|Le Mans|Plus de 8.5 corners,2026-12-04 16:40,2026-12-05,Ligue 1,Paris FC - Le Mans,Paris FC,Le Mans,Plus de 8.5 corners,-1,0.557,,corners,,
+2026-12-05|Konyaspor|Gaziantep|Plus de 8.5 corners,2026-12-04 16:40,2026-12-05,Süper Lig,Konyaspor - Gaziantep,Konyaspor,Gaziantep,Plus de 8.5 corners,-1,0.553,,corners,,
+2026-12-05|Ein Frankfurt|Werder Bremen|Plus de 9.5 corners,2026-12-04 16:40,2026-12-05,Bundesliga,Ein Frankfurt - Werder Bremen,Ein Frankfurt,Werder Bremen,Plus de 9.5 corners,-1,0.553,,corners,,
+2026-12-05|Sparta Rotterdam|Nijmegen|Moins de 10.5 corners,2026-12-04 16:40,2026-12-05,Eredivisie,Sparta Rotterdam - Nijmegen,Sparta Rotterdam,Nijmegen,Moins de 10.5 corners,-1,0.553,,corners,,
+2026-12-05|Man United|Coventry|Moins de 10.5 corners,2026-12-04 16:40,2026-12-05,Premier League,Man United - Coventry,Man United,Coventry,Moins de 10.5 corners,-1,0.551,,corners,,
+2026-12-05|Willem II|Feyenoord|Moins de 10.5 corners,2026-12-04 16:40,2026-12-05,Eredivisie,Willem II - Feyenoord,Willem II,Feyenoord,Moins de 10.5 corners,-1,0.55,,corners,,
+2026-12-05|Lens|Le Havre|Plus de 9.5 corners,2026-12-04 16:40,2026-12-05,Ligue 1,Lens - Le Havre,Lens,Le Havre,Plus de 9.5 corners,-1,0.55,,corners,,
+2026-12-05|Strasbourg|Lorient|Moins de 9.5 corners,2026-12-04 16:40,2026-12-05,Ligue 1,Strasbourg - Lorient,Strasbourg,Lorient,Moins de 9.5 corners,-1,0.549,,corners,,
+2026-12-04|cote2|2026-12-05|Frosinone|Inter|Les deux équipes marquent+2026-12-04|Galatasaray|Rizespor|Les deux équipes marquent,2026-12-04 16:40,2026-12-04,Ticket,Ticket du 04/12,,,"2 paris, cote ~2.37",-1,0.421,,cote2,2026-12-05|Frosinone|Inter|Les deux équipes marquent;2026-12-04|Galatasaray|Rizespor|Les deux équipes marquent,
