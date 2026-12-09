@@ -791,31 +791,51 @@ cle,genere,jour,ligue,match,home,away,pari,k,p,resultat,type,extra,reel
 2026-12-07|Kasimpasa|Goztep|Moins de 9.5 corners,2026-12-06 17:09,2026-12-07,Süper Lig,Kasimpasa - Goztep,Kasimpasa,Goztep,Moins de 9.5 corners,-1,0.53,1.0,corners,,7 corners
 2026-12-06|Famalicao|Academico Viseu|Plus de 9.5 corners,2026-12-06 17:09,2026-12-06,Liga Portugal,Famalicao - Academico Viseu,Famalicao,Academico Viseu,Plus de 9.5 corners,-1,0.526,0.0,corners,,6 corners
 2026-12-06|Getafe|Valencia|Plus de 9.5 corners,2026-12-06 17:09,2026-12-06,La Liga,Getafe - Valencia,Getafe,Valencia,Plus de 9.5 corners,-1,0.519,0.0,corners,,7 corners
-2026-12-08|FC Bayern München|SK Slavia Praha|Les deux équipes marquent,2026-12-07 21:31,2026-12-08,Champions League,FC Bayern München - SK Slavia Praha,FC Bayern München,SK Slavia Praha,Les deux équipes marquent,4,0.631,,jour,,
-2026-12-08|FC Barcelona|Manchester City FC|Les deux équipes marquent,2026-12-07 21:31,2026-12-08,Champions League,FC Barcelona - Manchester City FC,FC Barcelona,Manchester City FC,Les deux équipes marquent,4,0.607,,jour,,
-2026-12-08|Manchester United FC|RB Leipzig|Les deux équipes marquent,2026-12-07 21:31,2026-12-08,Champions League,Manchester United FC - RB Leipzig,Manchester United FC,RB Leipzig,Les deux équipes marquent,4,0.585,,jour,,
-2026-12-08|SSC Napoli|Club Brugge KV|X2 (nul ou extérieur),2026-12-07 21:31,2026-12-08,Champions League,SSC Napoli - Club Brugge KV,SSC Napoli,Club Brugge KV,X2 (nul ou extérieur),3,0.554,,jour,,
-2026-12-08|PAE AEK|Galatasaray SK|Les deux équipes marquent,2026-12-07 21:31,2026-12-08,Champions League,PAE AEK - Galatasaray SK,PAE AEK,Galatasaray SK,Les deux équipes marquent,4,0.554,,jour,,
-2026-12-08|Viking FK|Feyenoord Rotterdam|Les deux équipes marquent,2026-12-07 21:31,2026-12-08,Champions League,Viking FK - Feyenoord Rotterdam,Viking FK,Feyenoord Rotterdam,Les deux équipes marquent,4,0.544,,jour,,
-2026-12-08|Aston Villa FC|Paris Saint-Germain FC|X2 (nul ou extérieur),2026-12-07 21:31,2026-12-08,Champions League,Aston Villa FC - Paris Saint-Germain FC,Aston Villa FC,Paris Saint-Germain FC,X2 (nul ou extérieur),3,0.542,,jour,,
-2026-12-08|AS Roma|Sporting Clube de Portugal|Les deux équipes marquent,2026-12-07 21:31,2026-12-08,Champions League,AS Roma - Sporting Clube de Portugal,AS Roma,Sporting Clube de Portugal,Les deux équipes marquent,4,0.513,,jour,,
-2026-12-08|Villarreal CF|Sabah FK|Victoire domicile,2026-12-07 21:31,2026-12-08,Champions League,Villarreal CF - Sabah FK,Villarreal CF,Sabah FK,Victoire domicile,0,0.504,,jour,,
-2026-12-08|AS Roma|Sporting Clube de Portugal|score,2026-12-07 21:31,2026-12-08,Champions League,AS Roma - Sporting Clube de Portugal,AS Roma,Sporting Clube de Portugal,1-1,-1,0.117,,score,,
-2026-12-08|PAE AEK|Galatasaray SK|score,2026-12-07 21:31,2026-12-08,Champions League,PAE AEK - Galatasaray SK,PAE AEK,Galatasaray SK,1-1,-1,0.117,,score,,
-2026-12-08|Viking FK|Feyenoord Rotterdam|score,2026-12-07 21:31,2026-12-08,Champions League,Viking FK - Feyenoord Rotterdam,Viking FK,Feyenoord Rotterdam,1-1,-1,0.112,,score,,
-2026-12-08|Villarreal CF|Sabah FK|score,2026-12-07 21:31,2026-12-08,Champions League,Villarreal CF - Sabah FK,Villarreal CF,Sabah FK,1-1,-1,0.107,,score,,
-2026-12-08|SSC Napoli|Club Brugge KV|score,2026-12-07 21:31,2026-12-08,Champions League,SSC Napoli - Club Brugge KV,SSC Napoli,Club Brugge KV,1-1,-1,0.103,,score,,
-2026-12-09|Arsenal FC|Real Madrid CF|Victoire domicile,2026-12-08 20:19,2026-12-09,Champions League,Arsenal FC - Real Madrid CF,Arsenal FC,Real Madrid CF,Victoire domicile,0,0.604,,jour,,
-2026-12-09|LASK Linz|Fenerbahçe SK|Victoire domicile,2026-12-08 20:19,2026-12-09,Champions League,LASK Linz - Fenerbahçe SK,LASK Linz,Fenerbahçe SK,Victoire domicile,0,0.556,,jour,,
-2026-12-09|VfB Stuttgart|Lille OSC|Victoire domicile,2026-12-08 20:19,2026-12-09,Champions League,VfB Stuttgart - Lille OSC,VfB Stuttgart,Lille OSC,Victoire domicile,0,0.554,,jour,,
-2026-12-09|PSV|Club Atlético de Madrid|Pas les deux équipes qui marquent,2026-12-08 20:19,2026-12-09,Champions League,PSV - Club Atlético de Madrid,PSV,Club Atlético de Madrid,Pas les deux équipes qui marquent,5,0.548,,jour,,
-2026-12-09|Liverpool FC|FC Porto|Les deux équipes marquent,2026-12-08 20:19,2026-12-09,Champions League,Liverpool FC - FC Porto,Liverpool FC,FC Porto,Les deux équipes marquent,4,0.545,,jour,,
-2026-12-09|ŠK Slovan Bratislava|FK Shakhtar Donetsk|Moins de 2.5 buts,2026-12-08 20:19,2026-12-09,Champions League,ŠK Slovan Bratislava - FK Shakhtar Donetsk,ŠK Slovan Bratislava,FK Shakhtar Donetsk,Moins de 2.5 buts,8,0.542,,jour,,
-2026-12-09|Real Betis Balompié|Como 1907|Victoire domicile,2026-12-08 20:19,2026-12-09,Champions League,Real Betis Balompié - Como 1907,Real Betis Balompié,Como 1907,Victoire domicile,0,0.533,,jour,,
-2026-12-09|Racing Club de Lens|FK Bodø/Glimt|Les deux équipes marquent,2026-12-08 20:19,2026-12-09,Champions League,Racing Club de Lens - FK Bodø/Glimt,Racing Club de Lens,FK Bodø/Glimt,Les deux équipes marquent,4,0.527,,jour,,
-2026-12-09|Borussia Dortmund|FC Internazionale Milano|X2 (nul ou extérieur),2026-12-08 20:19,2026-12-09,Champions League,Borussia Dortmund - FC Internazionale Milano,Borussia Dortmund,FC Internazionale Milano,X2 (nul ou extérieur),3,0.524,,jour,,
-2026-12-09|Millonarios|Deportivo Cali|score,2026-12-08 20:19,2026-12-09,Liga Colombia,Millonarios - Deportivo Cali,Millonarios,Deportivo Cali,1-0,-1,0.14,,score,,
-2026-12-09|PSV|Club Atlético de Madrid|score,2026-12-08 20:19,2026-12-09,Champions League,PSV - Club Atlético de Madrid,PSV,Club Atlético de Madrid,1-1,-1,0.13,,score,,
-2026-12-09|América de Cali|Atlético Bucaramanga|score,2026-12-08 20:19,2026-12-09,Liga Colombia,América de Cali - Atlético Bucaramanga,América de Cali,Atlético Bucaramanga,1-1,-1,0.128,,score,,
-2026-12-09|ŠK Slovan Bratislava|FK Shakhtar Donetsk|score,2026-12-08 20:19,2026-12-09,Champions League,ŠK Slovan Bratislava - FK Shakhtar Donetsk,ŠK Slovan Bratislava,FK Shakhtar Donetsk,1-1,-1,0.121,,score,,
-2026-12-09|Borussia Dortmund|FC Internazionale Milano|score,2026-12-08 20:19,2026-12-09,Champions League,Borussia Dortmund - FC Internazionale Milano,Borussia Dortmund,FC Internazionale Milano,1-1,-1,0.118,,score,,
+2026-12-08|FC Bayern München|SK Slavia Praha|Les deux équipes marquent,2026-12-07 21:31,2026-12-08,Champions League,FC Bayern München - SK Slavia Praha,FC Bayern München,SK Slavia Praha,Les deux équipes marquent,4,0.631,1.0,jour,,3-5
+2026-12-08|FC Barcelona|Manchester City FC|Les deux équipes marquent,2026-12-07 21:31,2026-12-08,Champions League,FC Barcelona - Manchester City FC,FC Barcelona,Manchester City FC,Les deux équipes marquent,4,0.607,1.0,jour,,2-1
+2026-12-08|Manchester United FC|RB Leipzig|Les deux équipes marquent,2026-12-07 21:31,2026-12-08,Champions League,Manchester United FC - RB Leipzig,Manchester United FC,RB Leipzig,Les deux équipes marquent,4,0.585,1.0,jour,,1-1
+2026-12-08|SSC Napoli|Club Brugge KV|X2 (nul ou extérieur),2026-12-07 21:31,2026-12-08,Champions League,SSC Napoli - Club Brugge KV,SSC Napoli,Club Brugge KV,X2 (nul ou extérieur),3,0.554,0.0,jour,,2-1
+2026-12-08|PAE AEK|Galatasaray SK|Les deux équipes marquent,2026-12-07 21:31,2026-12-08,Champions League,PAE AEK - Galatasaray SK,PAE AEK,Galatasaray SK,Les deux équipes marquent,4,0.554,1.0,jour,,3-3
+2026-12-08|Viking FK|Feyenoord Rotterdam|Les deux équipes marquent,2026-12-07 21:31,2026-12-08,Champions League,Viking FK - Feyenoord Rotterdam,Viking FK,Feyenoord Rotterdam,Les deux équipes marquent,4,0.544,1.0,jour,,3-2
+2026-12-08|Aston Villa FC|Paris Saint-Germain FC|X2 (nul ou extérieur),2026-12-07 21:31,2026-12-08,Champions League,Aston Villa FC - Paris Saint-Germain FC,Aston Villa FC,Paris Saint-Germain FC,X2 (nul ou extérieur),3,0.542,1.0,jour,,1-1
+2026-12-08|AS Roma|Sporting Clube de Portugal|Les deux équipes marquent,2026-12-07 21:31,2026-12-08,Champions League,AS Roma - Sporting Clube de Portugal,AS Roma,Sporting Clube de Portugal,Les deux équipes marquent,4,0.513,0.0,jour,,0-0
+2026-12-08|Villarreal CF|Sabah FK|Victoire domicile,2026-12-07 21:31,2026-12-08,Champions League,Villarreal CF - Sabah FK,Villarreal CF,Sabah FK,Victoire domicile,0,0.504,1.0,jour,,4-2
+2026-12-08|AS Roma|Sporting Clube de Portugal|score,2026-12-07 21:31,2026-12-08,Champions League,AS Roma - Sporting Clube de Portugal,AS Roma,Sporting Clube de Portugal,1-1,-1,0.117,0.0,score,,0-0
+2026-12-08|PAE AEK|Galatasaray SK|score,2026-12-07 21:31,2026-12-08,Champions League,PAE AEK - Galatasaray SK,PAE AEK,Galatasaray SK,1-1,-1,0.117,0.0,score,,3-3
+2026-12-08|Viking FK|Feyenoord Rotterdam|score,2026-12-07 21:31,2026-12-08,Champions League,Viking FK - Feyenoord Rotterdam,Viking FK,Feyenoord Rotterdam,1-1,-1,0.112,0.0,score,,3-2
+2026-12-08|Villarreal CF|Sabah FK|score,2026-12-07 21:31,2026-12-08,Champions League,Villarreal CF - Sabah FK,Villarreal CF,Sabah FK,1-1,-1,0.107,0.0,score,,4-2
+2026-12-08|SSC Napoli|Club Brugge KV|score,2026-12-07 21:31,2026-12-08,Champions League,SSC Napoli - Club Brugge KV,SSC Napoli,Club Brugge KV,1-1,-1,0.103,0.0,score,,2-1
+2026-12-09|Arsenal FC|Real Madrid CF|Victoire domicile,2026-12-08 20:19,2026-12-09,Champions League,Arsenal FC - Real Madrid CF,Arsenal FC,Real Madrid CF,Victoire domicile,0,0.604,0.0,jour,,2-4
+2026-12-09|LASK Linz|Fenerbahçe SK|Victoire domicile,2026-12-08 20:19,2026-12-09,Champions League,LASK Linz - Fenerbahçe SK,LASK Linz,Fenerbahçe SK,Victoire domicile,0,0.556,0.0,jour,,2-2
+2026-12-09|VfB Stuttgart|Lille OSC|Victoire domicile,2026-12-08 20:19,2026-12-09,Champions League,VfB Stuttgart - Lille OSC,VfB Stuttgart,Lille OSC,Victoire domicile,0,0.554,0.0,jour,,0-1
+2026-12-09|PSV|Club Atlético de Madrid|Pas les deux équipes qui marquent,2026-12-08 20:19,2026-12-09,Champions League,PSV - Club Atlético de Madrid,PSV,Club Atlético de Madrid,Pas les deux équipes qui marquent,5,0.548,0.0,jour,,1-1
+2026-12-09|Liverpool FC|FC Porto|Les deux équipes marquent,2026-12-08 20:19,2026-12-09,Champions League,Liverpool FC - FC Porto,Liverpool FC,FC Porto,Les deux équipes marquent,4,0.545,1.0,jour,,1-2
+2026-12-09|ŠK Slovan Bratislava|FK Shakhtar Donetsk|Moins de 2.5 buts,2026-12-08 20:19,2026-12-09,Champions League,ŠK Slovan Bratislava - FK Shakhtar Donetsk,ŠK Slovan Bratislava,FK Shakhtar Donetsk,Moins de 2.5 buts,8,0.542,0.0,jour,,0-3
+2026-12-09|Real Betis Balompié|Como 1907|Victoire domicile,2026-12-08 20:19,2026-12-09,Champions League,Real Betis Balompié - Como 1907,Real Betis Balompié,Como 1907,Victoire domicile,0,0.533,0.0,jour,,0-0
+2026-12-09|Racing Club de Lens|FK Bodø/Glimt|Les deux équipes marquent,2026-12-08 20:19,2026-12-09,Champions League,Racing Club de Lens - FK Bodø/Glimt,Racing Club de Lens,FK Bodø/Glimt,Les deux équipes marquent,4,0.527,0.0,jour,,4-0
+2026-12-09|Borussia Dortmund|FC Internazionale Milano|X2 (nul ou extérieur),2026-12-08 20:19,2026-12-09,Champions League,Borussia Dortmund - FC Internazionale Milano,Borussia Dortmund,FC Internazionale Milano,X2 (nul ou extérieur),3,0.524,0.0,jour,,2-1
+2026-12-09|Millonarios|Deportivo Cali|score,2026-12-08 20:19,2026-12-09,Liga Colombia,Millonarios - Deportivo Cali,Millonarios,Deportivo Cali,1-0,-1,0.14,0.0,score,,2-2
+2026-12-09|PSV|Club Atlético de Madrid|score,2026-12-08 20:19,2026-12-09,Champions League,PSV - Club Atlético de Madrid,PSV,Club Atlético de Madrid,1-1,-1,0.13,1.0,score,,1-1
+2026-12-09|América de Cali|Atlético Bucaramanga|score,2026-12-08 20:19,2026-12-09,Liga Colombia,América de Cali - Atlético Bucaramanga,América de Cali,Atlético Bucaramanga,1-1,-1,0.128,0.0,score,,1-2
+2026-12-09|ŠK Slovan Bratislava|FK Shakhtar Donetsk|score,2026-12-08 20:19,2026-12-09,Champions League,ŠK Slovan Bratislava - FK Shakhtar Donetsk,ŠK Slovan Bratislava,FK Shakhtar Donetsk,1-1,-1,0.121,0.0,score,,0-3
+2026-12-09|Borussia Dortmund|FC Internazionale Milano|score,2026-12-08 20:19,2026-12-09,Champions League,Borussia Dortmund - FC Internazionale Milano,Borussia Dortmund,FC Internazionale Milano,1-1,-1,0.118,0.0,score,,2-1
+2026-12-10|Hapoel Be'er|Juventus|Les deux équipes marquent,2026-12-09 23:06,2026-12-10,Europa League,Hapoel Be'er - Juventus,Hapoel Be'er,Juventus,Les deux équipes marquent,4,0.557,,jour,,
+2026-12-10|Lech Poznan|Ferencvaros|Les deux équipes marquent,2026-12-09 23:06,2026-12-10,Europa League,Lech Poznan - Ferencvaros,Lech Poznan,Ferencvaros,Les deux équipes marquent,4,0.546,,jour,,
+2026-12-10|AFC Bournemouth|Viktoria Plzen|Les deux équipes marquent,2026-12-09 23:06,2026-12-10,Europa League,AFC Bournemouth - Viktoria Plzen,AFC Bournemouth,Viktoria Plzen,Les deux équipes marquent,4,0.534,,jour,,
+2026-12-10|Stade Rennais|Dinamo Zagreb|Les deux équipes marquent,2026-12-09 23:06,2026-12-10,Europa League,Stade Rennais - Dinamo Zagreb,Stade Rennais,Dinamo Zagreb,Les deux équipes marquent,4,0.533,,jour,,
+2026-12-10|RB Salzburg|Sparta Prague|Plus de 2.5 buts,2026-12-09 23:06,2026-12-10,Europa League,RB Salzburg - Sparta Prague,RB Salzburg,Sparta Prague,Plus de 2.5 buts,7,0.531,,jour,,
+2026-12-10|Real Sociedad|Torreense|Les deux équipes marquent,2026-12-09 23:06,2026-12-10,Europa League,Real Sociedad - Torreense,Real Sociedad,Torreense,Les deux équipes marquent,4,0.531,,jour,,
+2026-12-10|Omonia Nicosia|Celtic|Plus de 2.5 buts,2026-12-09 23:06,2026-12-10,Europa League,Omonia Nicosia - Celtic,Omonia Nicosia,Celtic,Plus de 2.5 buts,7,0.525,,jour,,
+2026-12-10|AC Milan|Sunderland|Les deux équipes marquent,2026-12-09 23:06,2026-12-10,Europa League,AC Milan - Sunderland,AC Milan,Sunderland,Les deux équipes marquent,4,0.525,,jour,,
+2026-12-10|SK Brann|Braga|Les deux équipes marquent,2026-12-09 23:06,2026-12-10,Conference League,SK Brann - Braga,SK Brann,Braga,Les deux équipes marquent,4,0.525,,jour,,
+2026-12-10|Sint-Truidense|Ajax Amsterdam|Les deux équipes marquent,2026-12-09 23:06,2026-12-10,Conference League,Sint-Truidense - Ajax Amsterdam,Sint-Truidense,Ajax Amsterdam,Les deux équipes marquent,4,0.523,,jour,,
+2026-12-10|Anderlecht|TSG Hoffenheim|X2 (nul ou extérieur),2026-12-09 23:06,2026-12-10,Europa League,Anderlecht - TSG Hoffenheim,Anderlecht,TSG Hoffenheim,X2 (nul ou extérieur),3,0.521,,jour,,
+2026-12-10|Brighton & Hove Albion|AS Monaco|Moins de 2.5 buts,2026-12-09 23:06,2026-12-10,Conference League,Brighton & Hove Albion - AS Monaco,Brighton & Hove Albion,AS Monaco,Moins de 2.5 buts,8,0.521,,jour,,
+2026-12-10|Lincoln Red Imps|FC Midtjylland|Les deux équipes marquent,2026-12-09 23:06,2026-12-10,Conference League,Lincoln Red Imps - FC Midtjylland,Lincoln Red Imps,FC Midtjylland,Les deux équipes marquent,4,0.517,,jour,,
+2026-12-10|Independiente Santa Fe|Independiente Medellín|Pas les deux équipes qui marquent,2026-12-09 23:06,2026-12-10,Liga Colombia,Independiente Santa Fe - Independiente Medellín,Independiente Santa Fe,Independiente Medellín,Pas les deux équipes qui marquent,5,0.517,,jour,,
+2026-12-10|SC Freiburg|Panathinaikos|Plus de 2.5 buts,2026-12-09 23:06,2026-12-10,Conference League,SC Freiburg - Panathinaikos,SC Freiburg,Panathinaikos,Plus de 2.5 buts,7,0.516,,jour,,
+2026-12-10|Atlético Nacional|Once Caldas|score,2026-12-09 23:06,2026-12-10,Liga Colombia,Atlético Nacional - Once Caldas,Atlético Nacional,Once Caldas,1-0,-1,0.141,,score,,
+2026-12-10|Independiente Santa Fe|Independiente Medellín|score,2026-12-09 23:06,2026-12-10,Liga Colombia,Independiente Santa Fe - Independiente Medellín,Independiente Santa Fe,Independiente Medellín,1-0,-1,0.136,,score,,
+2026-12-10|FC Thun|KAA Gent|score,2026-12-09 23:06,2026-12-10,Conference League,FC Thun - KAA Gent,FC Thun,KAA Gent,1-1,-1,0.124,,score,,
+2026-12-10|Heart of Midlothian|Borac Banja Luka|score,2026-12-09 23:06,2026-12-10,Conference League,Heart of Midlothian - Borac Banja Luka,Heart of Midlothian,Borac Banja Luka,1-1,-1,0.124,,score,,
+2026-12-10|Hajduk Split|FC Nordsjælland|score,2026-12-09 23:06,2026-12-10,Conference League,Hajduk Split - FC Nordsjælland,Hajduk Split,FC Nordsjælland,1-1,-1,0.123,,score,,
