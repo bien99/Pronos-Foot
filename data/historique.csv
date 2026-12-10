@@ -832,10 +832,14 @@ cle,genere,jour,ligue,match,home,away,pari,k,p,resultat,type,extra,reel
 2026-12-10|Anderlecht|TSG Hoffenheim|X2 (nul ou extérieur),2026-12-09 23:06,2026-12-10,Europa League,Anderlecht - TSG Hoffenheim,Anderlecht,TSG Hoffenheim,X2 (nul ou extérieur),3,0.521,,jour,,
 2026-12-10|Brighton & Hove Albion|AS Monaco|Moins de 2.5 buts,2026-12-09 23:06,2026-12-10,Conference League,Brighton & Hove Albion - AS Monaco,Brighton & Hove Albion,AS Monaco,Moins de 2.5 buts,8,0.521,,jour,,
 2026-12-10|Lincoln Red Imps|FC Midtjylland|Les deux équipes marquent,2026-12-09 23:06,2026-12-10,Conference League,Lincoln Red Imps - FC Midtjylland,Lincoln Red Imps,FC Midtjylland,Les deux équipes marquent,4,0.517,,jour,,
-2026-12-10|Independiente Santa Fe|Independiente Medellín|Pas les deux équipes qui marquent,2026-12-09 23:06,2026-12-10,Liga Colombia,Independiente Santa Fe - Independiente Medellín,Independiente Santa Fe,Independiente Medellín,Pas les deux équipes qui marquent,5,0.517,,jour,,
+2026-12-10|Independiente Santa Fe|Independiente Medellín|Pas les deux équipes qui marquent,2026-12-09 23:06,2026-12-10,Liga Colombia,Independiente Santa Fe - Independiente Medellín,Independiente Santa Fe,Independiente Medellín,Pas les deux équipes qui marquent,5,0.517,1.0,jour,,2-0
 2026-12-10|SC Freiburg|Panathinaikos|Plus de 2.5 buts,2026-12-09 23:06,2026-12-10,Conference League,SC Freiburg - Panathinaikos,SC Freiburg,Panathinaikos,Plus de 2.5 buts,7,0.516,,jour,,
-2026-12-10|Atlético Nacional|Once Caldas|score,2026-12-09 23:06,2026-12-10,Liga Colombia,Atlético Nacional - Once Caldas,Atlético Nacional,Once Caldas,1-0,-1,0.141,,score,,
-2026-12-10|Independiente Santa Fe|Independiente Medellín|score,2026-12-09 23:06,2026-12-10,Liga Colombia,Independiente Santa Fe - Independiente Medellín,Independiente Santa Fe,Independiente Medellín,1-0,-1,0.136,,score,,
+2026-12-10|Atlético Nacional|Once Caldas|score,2026-12-09 23:06,2026-12-10,Liga Colombia,Atlético Nacional - Once Caldas,Atlético Nacional,Once Caldas,1-0,-1,0.141,0.0,score,,2-2
+2026-12-10|Independiente Santa Fe|Independiente Medellín|score,2026-12-09 23:06,2026-12-10,Liga Colombia,Independiente Santa Fe - Independiente Medellín,Independiente Santa Fe,Independiente Medellín,1-0,-1,0.136,0.0,score,,2-0
 2026-12-10|FC Thun|KAA Gent|score,2026-12-09 23:06,2026-12-10,Conference League,FC Thun - KAA Gent,FC Thun,KAA Gent,1-1,-1,0.124,,score,,
 2026-12-10|Heart of Midlothian|Borac Banja Luka|score,2026-12-09 23:06,2026-12-10,Conference League,Heart of Midlothian - Borac Banja Luka,Heart of Midlothian,Borac Banja Luka,1-1,-1,0.124,,score,,
 2026-12-10|Hajduk Split|FC Nordsjælland|score,2026-12-09 23:06,2026-12-10,Conference League,Hajduk Split - FC Nordsjælland,Hajduk Split,FC Nordsjælland,1-1,-1,0.123,,score,,
+2026-12-12|Rosario Central|River Plate|Plus de 2.5 buts,2026-12-11 00:45,2026-12-12,Liga Argentina,Rosario Central - River Plate,Rosario Central,River Plate,Plus de 2.5 buts,7,0.502,,jour,,
+2026-12-11|Cruz Azul|Guadalajara Chivas|Moins de 2.5 buts,2026-12-11 00:45,2026-12-11,Liga MX,Cruz Azul - Guadalajara Chivas,Cruz Azul,Guadalajara Chivas,Moins de 2.5 buts,8,0.502,,jour,,
+2026-12-12|Rosario Central|River Plate|score,2026-12-11 00:45,2026-12-12,Liga Argentina,Rosario Central - River Plate,Rosario Central,River Plate,1-1,-1,0.122,,score,,
+2026-12-11|Cruz Azul|Guadalajara Chivas|score,2026-12-11 00:45,2026-12-11,Liga MX,Cruz Azul - Guadalajara Chivas,Cruz Azul,Guadalajara Chivas,1-1,-1,0.12,,score,,
