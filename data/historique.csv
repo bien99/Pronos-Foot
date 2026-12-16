@@ -839,9 +839,9 @@ cle,genere,jour,ligue,match,home,away,pari,k,p,resultat,type,extra,reel
 2026-12-10|FC Thun|KAA Gent|score,2026-12-09 23:06,2026-12-10,Conference League,FC Thun - KAA Gent,FC Thun,KAA Gent,1-1,-1,0.124,0.0,score,,2-3
 2026-12-10|Heart of Midlothian|Borac Banja Luka|score,2026-12-09 23:06,2026-12-10,Conference League,Heart of Midlothian - Borac Banja Luka,Heart of Midlothian,Borac Banja Luka,1-1,-1,0.124,0.0,score,,1-0
 2026-12-10|Hajduk Split|FC Nordsjælland|score,2026-12-09 23:06,2026-12-10,Conference League,Hajduk Split - FC Nordsjælland,Hajduk Split,FC Nordsjælland,1-1,-1,0.123,0.0,score,,0-4
-2026-12-12|Rosario Central|River Plate|Plus de 2.5 buts,2026-12-11 00:45,2026-12-12,Liga Argentina,Rosario Central - River Plate,Rosario Central,River Plate,Plus de 2.5 buts,7,0.502,,jour,,
+2026-12-12|Rosario Central|River Plate|Plus de 2.5 buts,2026-12-11 00:45,2026-12-12,Liga Argentina,Rosario Central - River Plate,Rosario Central,River Plate,Plus de 2.5 buts,7,0.502,0.0,jour,,0-0
 2026-12-11|Cruz Azul|Guadalajara Chivas|Moins de 2.5 buts,2026-12-11 00:45,2026-12-11,Liga MX,Cruz Azul - Guadalajara Chivas,Cruz Azul,Guadalajara Chivas,Moins de 2.5 buts,8,0.502,0.0,jour,,2-1
-2026-12-12|Rosario Central|River Plate|score,2026-12-11 00:45,2026-12-12,Liga Argentina,Rosario Central - River Plate,Rosario Central,River Plate,1-1,-1,0.122,,score,,
+2026-12-12|Rosario Central|River Plate|score,2026-12-11 00:45,2026-12-12,Liga Argentina,Rosario Central - River Plate,Rosario Central,River Plate,1-1,-1,0.122,0.0,score,,0-0
 2026-12-11|Cruz Azul|Guadalajara Chivas|score,2026-12-11 00:45,2026-12-11,Liga MX,Cruz Azul - Guadalajara Chivas,Cruz Azul,Guadalajara Chivas,1-1,-1,0.12,0.0,score,,2-1
 2026-12-13|Ajax|Cambuur|Les deux équipes marquent,2026-12-12 01:12,2026-12-13,Eredivisie,Ajax - Cambuur,Ajax,Cambuur,Les deux équipes marquent,4,0.678,1.0,jour,,2-1
 2026-12-12|Dortmund|Augsburg|Les deux équipes marquent,2026-12-12 01:12,2026-12-12,Bundesliga,Dortmund - Augsburg,Dortmund,Augsburg,Les deux équipes marquent,4,0.656,1.0,jour,,4-2
@@ -909,10 +909,10 @@ cle,genere,jour,ligue,match,home,away,pari,k,p,resultat,type,extra,reel
 2026-12-14|Espanol|Celta|Moins de 2.5 buts,2026-12-13 23:36,2026-12-14,La Liga,Espanol - Celta,Espanol,Celta,Moins de 2.5 buts,8,0.542,1.0,jour,,1-1
 2026-12-14|Independiente Santa Fe|Atlético Bucaramanga|Moins de 2.5 buts,2026-12-13 23:36,2026-12-14,Liga Colombia,Independiente Santa Fe - Atlético Bucaramanga,Independiente Santa Fe,Atlético Bucaramanga,Moins de 2.5 buts,8,0.527,1.0,jour,,0-2
 2026-12-14|Hull|Tottenham|Plus de 2.5 buts,2026-12-13 23:36,2026-12-14,Premier League,Hull - Tottenham,Hull,Tottenham,Plus de 2.5 buts,7,0.519,0.0,jour,,2-0
-2026-12-14|Guadalajara Chivas|Cruz Azul|Moins de 2.5 buts,2026-12-13 23:36,2026-12-14,Liga MX,Guadalajara Chivas - Cruz Azul,Guadalajara Chivas,Cruz Azul,Moins de 2.5 buts,8,0.51,,jour,,
+2026-12-14|Guadalajara Chivas|Cruz Azul|Moins de 2.5 buts,2026-12-13 23:36,2026-12-14,Liga MX,Guadalajara Chivas - Cruz Azul,Guadalajara Chivas,Cruz Azul,Moins de 2.5 buts,8,0.51,0.0,jour,,2-1
 2026-12-14|Juventus|Monza|Les deux équipes marquent,2026-12-13 23:36,2026-12-14,Serie A,Juventus - Monza,Juventus,Monza,Les deux équipes marquent,4,0.507,1.0,jour,,1-2
 2026-12-14|Espanol|Celta|score,2026-12-13 23:36,2026-12-14,La Liga,Espanol - Celta,Espanol,Celta,1-1,-1,0.129,1.0,score,,1-1
-2026-12-14|Guadalajara Chivas|Cruz Azul|score,2026-12-13 23:36,2026-12-14,Liga MX,Guadalajara Chivas - Cruz Azul,Guadalajara Chivas,Cruz Azul,1-1,-1,0.126,,score,,
+2026-12-14|Guadalajara Chivas|Cruz Azul|score,2026-12-13 23:36,2026-12-14,Liga MX,Guadalajara Chivas - Cruz Azul,Guadalajara Chivas,Cruz Azul,1-1,-1,0.126,0.0,score,,2-1
 2026-12-14|Independiente Santa Fe|Atlético Bucaramanga|score,2026-12-13 23:36,2026-12-14,Liga Colombia,Independiente Santa Fe - Atlético Bucaramanga,Independiente Santa Fe,Atlético Bucaramanga,1-1,-1,0.125,0.0,score,,0-2
 2026-12-14|Hull|Tottenham|score,2026-12-13 23:36,2026-12-14,Premier League,Hull - Tottenham,Hull,Tottenham,1-1,-1,0.124,0.0,score,,2-0
 2026-12-14|Juventus|Monza|score,2026-12-13 23:36,2026-12-14,Serie A,Juventus - Monza,Juventus,Monza,2-0,-1,0.113,0.0,score,,1-2
@@ -928,3 +928,23 @@ cle,genere,jour,ligue,match,home,away,pari,k,p,resultat,type,extra,reel
 2026-12-14|Gaziantep|Besiktas|Moins de 9.5 corners,2026-12-13 23:36,2026-12-14,Süper Lig,Gaziantep - Besiktas,Gaziantep,Besiktas,Moins de 9.5 corners,-1,0.538,1.0,corners,,7 corners
 2026-12-14|Hull|Tottenham|Moins de 9.5 corners,2026-12-13 23:36,2026-12-14,Premier League,Hull - Tottenham,Hull,Tottenham,Moins de 9.5 corners,-1,0.532,0.0,corners,,17 corners
 2026-12-14|Benfica|Sp Braga|Plus de 9.5 corners,2026-12-13 23:36,2026-12-14,Liga Portugal,Benfica - Sp Braga,Benfica,Sp Braga,Plus de 9.5 corners,-1,0.53,1.0,corners,,12 corners
+2026-12-17|Panathinaikos|Brighton & Hove Albion|Les deux équipes marquent,2026-12-16 03:49,2026-12-17,Conference League,Panathinaikos - Brighton & Hove Albion,Panathinaikos,Brighton & Hove Albion,Les deux équipes marquent,4,0.541,,jour,,
+2026-12-17|Ajax Amsterdam|Getafe|Les deux équipes marquent,2026-12-16 03:49,2026-12-17,Conference League,Ajax Amsterdam - Getafe,Ajax Amsterdam,Getafe,Les deux équipes marquent,4,0.536,,jour,,
+2026-12-17|AS Monaco|Lincoln Red Imps|Les deux équipes marquent,2026-12-16 03:49,2026-12-17,Conference League,AS Monaco - Lincoln Red Imps,AS Monaco,Lincoln Red Imps,Les deux équipes marquent,4,0.532,,jour,,
+2026-12-17|FC Midtjylland|Hajduk Split|Les deux équipes marquent,2026-12-16 03:49,2026-12-17,Conference League,FC Midtjylland - Hajduk Split,FC Midtjylland,Hajduk Split,Les deux équipes marquent,4,0.52,,jour,,
+2026-12-17|Jablonec|Iberia 1999|Pas les deux équipes qui marquent,2026-12-16 03:49,2026-12-17,Conference League,Jablonec - Iberia 1999,Jablonec,Iberia 1999,Pas les deux équipes qui marquent,5,0.519,,jour,,
+2026-12-17|Braga|Egnatia|Moins de 2.5 buts,2026-12-16 03:49,2026-12-17,Conference League,Braga - Egnatia,Braga,Egnatia,Moins de 2.5 buts,8,0.515,,jour,,
+2026-12-17|FC Lugano|Sint-Truidense|Les deux équipes marquent,2026-12-16 03:49,2026-12-17,Conference League,FC Lugano - Sint-Truidense,FC Lugano,Sint-Truidense,Les deux équipes marquent,4,0.514,,jour,,
+2026-12-17|Borac Banja Luka|Riga FC|Pas les deux équipes qui marquent,2026-12-16 03:49,2026-12-17,Conference League,Borac Banja Luka - Riga FC,Borac Banja Luka,Riga FC,Pas les deux équipes qui marquent,5,0.513,,jour,,
+2026-12-17|FC Nordsjælland|KuPS Kuopio|Les deux équipes marquent,2026-12-16 03:49,2026-12-17,Conference League,FC Nordsjælland - KuPS Kuopio,FC Nordsjælland,KuPS Kuopio,Les deux équipes marquent,4,0.511,,jour,,
+2026-12-17|Pafos|Heart of Midlothian|Pas les deux équipes qui marquent,2026-12-16 03:49,2026-12-17,Conference League,Pafos - Heart of Midlothian,Pafos,Heart of Midlothian,Pas les deux équipes qui marquent,5,0.51,,jour,,
+2026-12-17|Atalanta|Mjällby AIF|Les deux équipes marquent,2026-12-16 03:49,2026-12-17,Conference League,Atalanta - Mjällby AIF,Atalanta,Mjällby AIF,Les deux équipes marquent,4,0.509,,jour,,
+2026-12-17|FC Twente|Kairat Almaty|Les deux équipes marquent,2026-12-16 03:49,2026-12-17,Conference League,FC Twente - Kairat Almaty,FC Twente,Kairat Almaty,Les deux équipes marquent,4,0.507,,jour,,
+2026-12-17|Inter D'Escaldes|AGF|Les deux équipes marquent,2026-12-16 03:49,2026-12-17,Conference League,Inter D'Escaldes - AGF,Inter D'Escaldes,AGF,Les deux équipes marquent,4,0.507,,jour,,
+2026-12-17|CSKA Sofia|FC Thun|X2 (nul ou extérieur),2026-12-16 03:49,2026-12-17,Conference League,CSKA Sofia - FC Thun,CSKA Sofia,FC Thun,X2 (nul ou extérieur),3,0.507,,jour,,
+2026-12-17|Atlético Bucaramanga|Independiente Santa Fe|Les deux équipes marquent,2026-12-16 03:49,2026-12-17,Liga Colombia,Atlético Bucaramanga - Independiente Santa Fe,Atlético Bucaramanga,Independiente Santa Fe,Les deux équipes marquent,4,0.505,,jour,,
+2026-12-17|Atlético Bucaramanga|Independiente Santa Fe|score,2026-12-16 03:49,2026-12-17,Liga Colombia,Atlético Bucaramanga - Independiente Santa Fe,Atlético Bucaramanga,Independiente Santa Fe,1-0,-1,0.131,,score,,
+2026-12-17|Braga|Egnatia|score,2026-12-16 03:49,2026-12-17,Conference League,Braga - Egnatia,Braga,Egnatia,1-1,-1,0.122,,score,,
+2026-12-17|KAA Gent|SK Brann|score,2026-12-16 03:49,2026-12-17,Conference League,KAA Gent - SK Brann,KAA Gent,SK Brann,1-1,-1,0.122,,score,,
+2026-12-17|Inter D'Escaldes|AGF|score,2026-12-16 03:49,2026-12-17,Conference League,Inter D'Escaldes - AGF,Inter D'Escaldes,AGF,1-1,-1,0.121,,score,,
+2026-12-17|FC Lugano|Sint-Truidense|score,2026-12-16 03:49,2026-12-17,Conference League,FC Lugano - Sint-Truidense,FC Lugano,Sint-Truidense,1-1,-1,0.12,,score,,
