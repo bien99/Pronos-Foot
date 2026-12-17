@@ -1,5 +1,5 @@
 {
- "genere": "16/12/2026 à 18:47",
+ "genere": "17/12/2026 à 14:59",
  "seuil": 50,
  "mode_cotes": false,
  "mode_cotes_stats": [
@@ -205,15 +205,15 @@
   },
   {
    "jour": "2026-12-17",
-   "heure": "01:30",
-   "ligue": "Liga Colombia",
-   "match": "Atlético Bucaramanga - Independiente Santa Fe",
-   "home": "Atlético Bucaramanga",
-   "away": "Independiente Santa Fe",
-   "pari": "Les deux équipes marquent",
-   "k": 4,
-   "p": 0.505,
-   "fam": "am"
+   "heure": "21:00",
+   "ligue": "Conference League",
+   "match": "Kauno Zalgiris - SC Freiburg",
+   "home": "Kauno Zalgiris",
+   "away": "SC Freiburg",
+   "pari": "Plus de 2.5 buts",
+   "k": 7,
+   "p": 0.503,
+   "fam": "eu"
   }
  ],
  "ticket": null,
@@ -253,24 +253,24 @@
  "scores": [
   {
    "jour": "2026-12-17",
-   "heure": "01:30",
-   "ligue": "Liga Colombia",
-   "match": "Atlético Bucaramanga - Independiente Santa Fe",
-   "home": "Atlético Bucaramanga",
-   "away": "Independiente Santa Fe",
-   "score": "1-0",
-   "p": 0.131,
+   "heure": "21:00",
+   "ligue": "Conference League",
+   "match": "KAA Gent - SK Brann",
+   "home": "KAA Gent",
+   "away": "SK Brann",
+   "score": "1-1",
+   "p": 0.122,
    "alt": [
     [
-     "1-1",
-     0.129
+     "1-0",
+     0.099
     ],
     [
-     "0-0",
-     0.098
+     "2-1",
+     0.089
     ]
    ],
-   "buts": 2.3
+   "buts": 2.7
   },
   {
    "jour": "2026-12-17",
@@ -289,27 +289,6 @@
     [
      "0-1",
      0.087
-    ]
-   ],
-   "buts": 2.7
-  },
-  {
-   "jour": "2026-12-17",
-   "heure": "21:00",
-   "ligue": "Conference League",
-   "match": "KAA Gent - SK Brann",
-   "home": "KAA Gent",
-   "away": "SK Brann",
-   "score": "1-1",
-   "p": 0.122,
-   "alt": [
-    [
-     "1-0",
-     0.099
-    ],
-    [
-     "2-1",
-     0.089
     ]
    ],
    "buts": 2.7
@@ -352,6 +331,27 @@
     [
      "2-1",
      0.086
+    ]
+   ],
+   "buts": 2.8
+  },
+  {
+   "jour": "2026-12-17",
+   "heure": "21:00",
+   "ligue": "Conference League",
+   "match": "CSKA Sofia - FC Thun",
+   "home": "CSKA Sofia",
+   "away": "FC Thun",
+   "score": "1-1",
+   "p": 0.119,
+   "alt": [
+    [
+     "1-0",
+     0.096
+    ],
+    [
+     "2-1",
+     0.091
     ]
    ],
    "buts": 2.8
@@ -699,7 +699,7 @@
     "ok": true
    }
   ],
-  "en_attente": 23
+  "en_attente": 24
  },
  "bilans": {
   "jour": {
@@ -1027,7 +1027,7 @@
      "ok": true
     }
    ],
-   "en_attente": 23
+   "en_attente": 24
   },
   "cote2": {
    "n": 20,
@@ -1545,7 +1545,7 @@
      "ok": false
     }
    ],
-   "en_attente": 14
+   "en_attente": 15
   },
   "cartons": {
    "n": 164,
